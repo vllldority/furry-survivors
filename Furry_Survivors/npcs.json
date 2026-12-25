@@ -1208,9 +1208,9 @@
     "type": "npc_class",
     "id": "NC_FURRY_WANDERER",
     "name": {
-      "str": "Фурри-скиталец"
+      "str": "Furry Wanderer"
     },
-    "job_description": "Иду куда нос ведёт.",
+    "job_description": "I go where my nose leads me.",
     "common": true,
     "common_spawn_weight": 3.0,
     "traits": [
@@ -1280,9 +1280,9 @@
     "type": "npc_class",
     "id": "NC_FURRY_HUNTER",
     "name": {
-      "str": "Фурри-охотник"
+      "str": "Furry Hunter"
     },
-    "job_description": "Выслеживаю дичь. Нюх не подводит.",
+    "job_description": "I track game.  My nose never lets me down.",
     "common": true,
     "common_spawn_weight": 2.0,
     "traits": [
@@ -1362,9 +1362,9 @@
     "type": "npc_class",
     "id": "NC_FURRY_TRADER",
     "name": {
-      "str": "Фурри-торговец"
+      "str": "Furry Trader"
     },
-    "job_description": "Меняю всякое. Заходи, посмотри.",
+    "job_description": "I trade all sorts of things.  Come take a look.",
     "common": true,
     "common_spawn_weight": 2.0,
     "traits": [
@@ -1426,9 +1426,9 @@
     "type": "npc_class",
     "id": "NC_FURRY_MEDIC",
     "name": {
-      "str": "Фурри-медик"
+      "str": "Furry Medic"
     },
-    "job_description": "Лечу лапы, хвосты и всё остальное.",
+    "job_description": "I patch up paws, tails and everything else.",
     "common": true,
     "common_spawn_weight": 1.5,
     "traits": [
@@ -1587,7 +1587,7 @@
     ],
     "responses": [
       {
-        "text": "О, ты тоже фурри! Расскажи о себе.",
+        "text": "Oh, you're a furry too!  Tell me about yourself.",
         "topic": "TALK_FURRY_ABOUT",
         "condition": {
           "and": [
@@ -1629,7 +1629,7 @@
         }
       },
       {
-        "text": "Это что, настоящий мех? И уши настоящие?",
+        "text": "Wait, is that real fur?  Are the ears real too?",
         "topic": "TALK_FURRY_ABOUT",
         "condition": {
           "and": [
@@ -1679,44 +1679,44 @@
     "id": "TALK_FURRY_ABOUT",
     "dynamic_line": {
       "npc_has_trait": "FURRY_WOLF",
-      "yes": "Волк, ага. Нет, на луну не вою. Ну, почти.",
+      "yes": "Yep, a wolf.  No, I don't howl at the moon.  Well, hardly ever.",
       "no": {
         "npc_has_trait": "FURRY_FOX",
-        "yes": "Хитрый лис, рыжий бес. Слышу это по пять раз на дню. Привыкнешь.",
+        "yes": "Sly as a fox, ha ha.  I hear that five times a day.  You get used to it.",
         "no": {
           "npc_has_trait": "FURRY_CAT",
-          "yes": "Если я молча смотрю в пустой угол, просто отойди от него. Я серьёзно.",
+          "yes": "If I stare silently into an empty corner, just step away from it.  I'm serious.",
           "no": {
             "npc_has_trait": "FURRY_RABBIT",
-            "yes": "Да, уши настоящие. Нет, трогать нельзя. Ладно, один раз.",
+            "yes": "Yes, the ears are real.  No, you can't touch them.  Okay, once.",
             "no": {
               "npc_has_trait": "FURRY_BEAR",
-              "yes": "Обычно в это время года я сплю. А тут такое.",
+              "yes": "I'm usually asleep this time of year.  And now this.",
               "no": {
                 "npc_has_trait": "FURRY_RACCOON",
-                "yes": "Ты даже не представляешь, что люди выбрасывали. Целые тостеры!",
+                "yes": "You have no idea what people used to throw away.  Whole toasters!",
                 "no": {
                   "npc_has_trait": "FURRY_LIZARD",
-                  "yes": "Главное, чтобы было тепло. Зомби я переживу, а вот зиму не уверен, что хочу.",
+                  "yes": "The main thing is to stay warm.  I can survive zombies, but winter?  Not so sure I want to.",
                   "no": {
                     "npc_has_trait": "FURRY_DEER",
-                    "yes": "Я слышу их раньше, чем они меня. Пока этого хватало.",
+                    "yes": "I hear them before they hear me.  So far that has been enough.",
                     "no": {
                       "npc_has_trait": "FURRY_FERRET",
-                      "yes": "Нужно что-нибудь достать? Я пролезу. Спроси потом, не сейчас. Хотя можно и сейчас.",
+                      "yes": "Need something fetched?  I can squeeze in.  Ask me later, not now.  Actually, now is fine too.",
                       "no": {
                         "npc_has_trait": "FURRY_SHARK",
-                        "yes": "Не бойся, я не кусаюсь. Ну, тебя не кусаю.",
+                        "yes": "Don't worry, I don't bite.  Well, not you.",
                         "no": {
                           "npc_has_trait": "FURRY_DRAGON",
-                          "yes": "Нет, сокровищ нет. А если бы были, так я тебе и скажу.",
+                          "yes": "No, I have no treasure.  And if I did, would I tell you?",
                           "no": {
                             "npc_has_trait": "FURRY_BAT",
-                            "yes": "Говори тише, пожалуйста. Я тебя и из соседнего дома услышу.",
+                            "yes": "Please keep your voice down.  I could hear you from the house next door.",
                             "no": {
                               "npc_has_trait": "FURRY_HYENA",
-                              "yes": "Что смешного? Да всё! Конец света, а у меня хвост. Хе-хе-хе.",
-                              "no": "Что? Хвост как хвост."
+                              "yes": "What's so funny?  Everything!  The world ended, and I have a tail.  Heh-heh-heh.",
+                              "no": "What?  It's just a tail."
                             }
                           }
                         }
@@ -1732,11 +1732,11 @@
     },
     "responses": [
       {
-        "text": "А как тебе удалось уцелеть?",
+        "text": "How did you manage to survive?",
         "topic": "TALK_FURRY_SURVIVE"
       },
       {
-        "text": "Понятно. Давай о другом.",
+        "text": "I see.  Let's talk about something else.",
         "topic": "TALK_NONE"
       }
     ]
@@ -1745,13 +1745,13 @@
     "type": "talk_topic",
     "id": "TALK_FURRY_SURVIVE",
     "dynamic_line": [
-      "Чутьё. Я замечаю мертвяков ещё за углом и просто иду в другую сторону.",
-      "Люди сначала шарахались, а потом шарахаться стало некому. Теперь все, кто остался, рады любой живой морде.",
-      "Сижу тихо, хвост поджимаю, по ночам не свечу фонарём. Пока работает."
+      "My senses.  I notice the dead while they're still around the corner, and I just walk the other way.",
+      "At first people shied away from me, and then there was nobody left to shy away.  Now everyone still around is happy to see any living face.",
+      "I stay quiet, keep my tail tucked and never use a flashlight at night.  It works so far."
     ],
     "responses": [
       {
-        "text": "Береги хвост.",
+        "text": "Watch your tail.",
         "topic": "TALK_NONE"
       }
     ]
@@ -1759,8 +1759,8 @@
   {
     "type": "mutation",
     "id": "FURRY_NPC_NEW",
-    "name": "Новый выживший",
-    "description": "Служебная метка мода.",
+    "name": "New Survivor",
+    "description": "Internal marker of the mod.",
     "player_display": false,
     "points": 0,
     "valid": false,

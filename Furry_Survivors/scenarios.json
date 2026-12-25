@@ -2,10 +2,10 @@
   {
     "type": "scenario",
     "id": "furry_wolf",
-    "name": "Фурри: волк",
+    "name": "Furry: Wolf",
     "points": 0,
-    "description": "Мир рухнул, а у тебя есть клыки, густая шкура и лучший нюх в округе. Плюсы: сила, выносливость, броня из меха, укус, слух, ночное зрение. Минусы: нужно больше еды, сильный запах, рычащий голос, летом жарко.",
-    "start_name": "На выбор",
+    "description": "The world has collapsed, but you have fangs, a thick pelt and the best nose around.  Pros: strength, stamina, fur armor, bite, hearing, night vision.  Cons: you need more food, strong scent, growling voice, summers are hot.",
+    "start_name": "Your choice",
     "allowed_locs": [
       "sloc_shelter_safe",
       "sloc_house",
@@ -44,10 +44,10 @@
   {
     "type": "scenario",
     "id": "furry_fox",
-    "name": "Фурри: лис",
+    "name": "Furry: Fox",
     "points": 0,
-    "description": "Мир рухнул, но лисы всегда выкручиваются. Плюсы: ловкость, восприятие, тихий шаг, слух, ночное зрение, клыки, обаяние. Минусы: меньше здоровья и переносимого веса, сильный запах, шубка защищает слабее волчьей.",
-    "start_name": "На выбор",
+    "description": "The world has collapsed, but foxes always find a way out.  Pros: dexterity, perception, quiet steps, hearing, night vision, fangs, charm.  Cons: less health and carry weight, strong scent, your coat protects less than a wolf's.",
+    "start_name": "Your choice",
     "allowed_locs": [
       "sloc_shelter_safe",
       "sloc_house",
@@ -86,10 +86,10 @@
   {
     "type": "scenario",
     "id": "furry_cat",
-    "name": "Фурри: кот",
+    "name": "Furry: Cat",
     "points": 0,
-    "description": "Мир рухнул, а кто теперь будет наполнять миску? Плюсы: ловкость, втяжные когти, кошачье зрение в темноте, тихий шаг, обаяние. Минусы: быстро выдыхаешься, часто хочешь спать, ненавидишь воду, нюх слабее, чем у волка и лисы.",
-    "start_name": "На выбор",
+    "description": "The world has collapsed, and who is going to fill your bowl now?  Pros: dexterity, retractable claws, feline night vision, quiet steps, charm.  Cons: you tire quickly, get sleepy often, hate water, and your nose is weaker than a wolf's or a fox's.",
+    "start_name": "Your choice",
     "allowed_locs": [
       "sloc_shelter_safe",
       "sloc_house",
@@ -130,10 +130,10 @@
   {
     "type": "scenario",
     "id": "furry_rabbit",
-    "name": "Фурри: кролик",
+    "name": "Furry: Rabbit",
     "points": 0,
-    "description": "Мир рухнул, и бегать теперь надо быстрее всех. Плюсы: быстрые ноги, выносливость, отличный слух, тихий шаг, тёплая шубка, обаяние. Минусы: слабее и хрупче других, плохо переносишь мясо.",
-    "start_name": "На выбор",
+    "description": "The world has collapsed, and now you have to outrun everyone.  Pros: fast legs, stamina, excellent hearing, quiet steps, warm coat, charm.  Cons: weaker and more fragile than others, meat does not agree with you.",
+    "start_name": "Your choice",
     "allowed_locs": [
       "sloc_shelter_safe",
       "sloc_house",
@@ -171,10 +171,10 @@
   {
     "type": "scenario",
     "id": "furry_bear",
-    "name": "Фурри: медведь",
+    "name": "Furry: Bear",
     "points": 0,
-    "description": "Мир рухнул прямо посреди спячки, и кто-то за это ответит. Плюсы: огромная сила, здоровье, самая толстая шкура, когти, клыки, лучший нюх. Минусы: медленный и неуклюжий, ешь за двоих, сильный запах, когти мешают мелкой работе, летом очень жарко.",
-    "start_name": "На выбор",
+    "description": "The world collapsed right in the middle of your hibernation, and someone is going to answer for it.  Pros: enormous strength, health, the thickest pelt, claws, fangs, the best nose.  Cons: slow and clumsy, you eat for two, strong scent, claws get in the way of fine work, summers are very hot.",
+    "start_name": "Your choice",
     "allowed_locs": [
       "sloc_shelter_safe",
       "sloc_house",
@@ -211,10 +211,10 @@
   {
     "type": "scenario",
     "id": "furry_raccoon",
-    "name": "Фурри: енот",
+    "name": "Furry: Raccoon",
     "points": 0,
-    "description": "Мир рухнул, и все мусорки теперь твои. Плюсы: ловкость, интеллект, ночное зрение, крепкий желудок, слух, обаяние. Минусы: слабее, ешь больше, сильный запах, часто хочешь спать, зверь-то ночной.",
-    "start_name": "На выбор",
+    "description": "The world has collapsed, and now every trash can is yours.  Pros: dexterity, intelligence, night vision, strong stomach, hearing, charm.  Cons: weaker, you eat more, strong scent, you get sleepy often, being a nocturnal animal and all.",
+    "start_name": "Your choice",
     "allowed_locs": [
       "sloc_shelter_safe",
       "sloc_house",
@@ -252,10 +252,10 @@
   {
     "type": "scenario",
     "id": "furry_lizard",
-    "name": "Фурри: ящер",
+    "name": "Furry: Lizard",
     "points": 0,
-    "description": "Мир рухнул, динозавры это уже проходили. Плюсы: чешуя как броня, быстро заживают раны, клыки, хвост, меньше нужно еды. Минусы: на холоде становишься медленным, людей убеждать труднее.",
-    "start_name": "На выбор",
+    "description": "The world has collapsed; the dinosaurs have been through this already.  Pros: scales like armor, wounds heal fast, fangs, a tail, you need less food.  Cons: the cold makes you slow, people are harder to persuade.",
+    "start_name": "Your choice",
     "allowed_locs": [
       "sloc_shelter_safe",
       "sloc_house",
@@ -293,10 +293,10 @@
   {
     "type": "scenario",
     "id": "furry_deer",
-    "name": "Фурри: олень",
+    "name": "Furry: Deer",
     "points": 0,
-    "description": "Мир рухнул, и в лесу теперь не самые вежливые соседи. Плюсы: зоркость, отличный слух, быстрые ноги, выносливость, тихий шаг, тёплая шерсть, обаяние. Минусы: меньше здоровья, плохо переносишь мясо.",
-    "start_name": "На выбор",
+    "description": "The world has collapsed, and the forest now has some rather impolite neighbors.  Pros: sharp eyes, excellent hearing, fast legs, stamina, quiet steps, warm fur, charm.  Cons: less health, meat does not agree with you.",
+    "start_name": "Your choice",
     "allowed_locs": [
       "sloc_shelter_safe",
       "sloc_house",
@@ -331,10 +331,10 @@
   {
     "type": "scenario",
     "id": "furry_ferret",
-    "name": "Фурри: хорёк",
+    "name": "Furry: Ferret",
     "points": 0,
-    "description": "Мир рухнул, зато теперь можно залезть куда угодно. Плюсы: большая ловкость, быстрые движения, ночное зрение, тихий шаг, клыки, тёплая шерсть. Минусы: хрупкость, маленькая грузоподъёмность, ешь больше, сильный запах, часто хочешь спать.",
-    "start_name": "На выбор",
+    "description": "The world has collapsed, but at least now you can sneak in anywhere.  Pros: high dexterity, quick movement, night vision, quiet steps, fangs, warm fur.  Cons: fragile, low carry weight, you eat more, strong scent, you get sleepy often.",
+    "start_name": "Your choice",
     "allowed_locs": [
       "sloc_shelter_safe",
       "sloc_house",
@@ -372,10 +372,10 @@
   {
     "type": "scenario",
     "id": "furry_shark",
-    "name": "Фурри: акула",
+    "name": "Furry: Shark",
     "points": 0,
-    "description": "Мир рухнул, но в воде всё ещё спокойно, потому что там ты. Плюсы: сила, здоровье, клыки, крепкая кожа, дышишь под водой, быстро плаваешь. Минусы: на суше чуть медленнее, ешь больше, людей убеждать труднее.",
-    "start_name": "На выбор",
+    "description": "The world has collapsed, but the water is still calm, because you are in it.  Pros: strength, health, fangs, tough skin, you breathe underwater and swim fast.  Cons: slightly slower on land, you eat more, people are harder to persuade.",
+    "start_name": "Your choice",
     "allowed_locs": [
       "sloc_shelter_safe",
       "sloc_house",
@@ -409,10 +409,10 @@
   {
     "type": "scenario",
     "id": "furry_dragon",
-    "name": "Фурри: дракон",
+    "name": "Furry: Dragon",
     "points": 0,
-    "description": "Мир рухнул, и сокровища остались без присмотра. Плюсы: сила, зоркость, чешуя как броня, стойкость к огню, клыки, когти, ночное зрение. Минусы: ешь в полтора раза больше, ловкость ниже, когти мешают мелкой работе.",
-    "start_name": "На выбор",
+    "description": "The world has collapsed, and all the treasure is left unattended.  Pros: strength, sharp eyes, scales like armor, fire resistance, fangs, claws, night vision.  Cons: you eat one and a half times as much, lower dexterity, claws get in the way of fine work.",
+    "start_name": "Your choice",
     "allowed_locs": [
       "sloc_shelter_safe",
       "sloc_house",
@@ -449,10 +449,10 @@
   {
     "type": "scenario",
     "id": "furry_bat",
-    "name": "Фурри: летучая мышь",
+    "name": "Furry: Bat",
     "points": 0,
-    "description": "Мир рухнул, и ночь теперь твоя целиком. Плюсы: эхолокация, острейший слух, ловкость, ночное зрение, лёгкие кости и быстрые движения, клыки. Минусы: мало сил и здоровья, удары тупым больнее, на ярком солнце становится хуже.",
-    "start_name": "На выбор",
+    "description": "The world has collapsed, and now the night is all yours.  Pros: echolocation, extremely sharp hearing, dexterity, night vision, light bones and quick movement, fangs.  Cons: low strength and health, blunt hits hurt more, bright sunlight makes you feel worse.",
+    "start_name": "Your choice",
     "allowed_locs": [
       "sloc_shelter_safe",
       "sloc_house",
@@ -488,10 +488,10 @@
   {
     "type": "scenario",
     "id": "furry_hyena",
-    "name": "Фурри: гиена",
+    "name": "Furry: Hyena",
     "points": 0,
-    "description": "Мир рухнул, и это почему-то очень смешно. Плюсы: сила, выносливость, терпишь боль, клыки, крепкий желудок, ночное зрение, шерсть. Минусы: ешь больше, сильный запах, рычащий голос, людей убеждать труднее.",
-    "start_name": "На выбор",
+    "description": "The world has collapsed, and for some reason that is hilarious.  Pros: strength, stamina, pain tolerance, fangs, strong stomach, night vision, fur.  Cons: you eat more, strong scent, growling voice, people are harder to persuade.",
+    "start_name": "Your choice",
     "allowed_locs": [
       "sloc_shelter_safe",
       "sloc_house",

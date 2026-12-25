@@ -2,18 +2,18 @@
   {
     "type": "mutation_category",
     "id": "FURRY",
-    "name": "Фурри",
+    "name": "Furry species",
     "threshold_mut": "THRESH_FURRY",
-    "mutagen_message": "Шёрстка на загривке встаёт дыбом.",
-    "memorial_message": "Остался собой: пушистым.",
+    "mutagen_message": "The fur on the back of your neck stands on end.",
+    "memorial_message": "Stayed true to their fluffy self.",
     "wip": true,
     "skip_test": true
   },
   {
     "type": "mutation",
     "id": "THRESH_FURRY",
-    "name": "Фурри",
-    "description": "Ты фурри до кончика хвоста.",
+    "name": "Furry species",
+    "description": "You are furry to the tip of your tail.",
     "threshold": true,
     "points": 0,
     "valid": false,
@@ -32,8 +32,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_WOLF_BLACK_TOP",
-    "name": "Окрас: чёрный (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: black (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -50,8 +50,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_WOLF_BLACK",
-    "name": "Окрас: чёрный",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: black",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -70,8 +70,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_WOLF_WHITE_TOP",
-    "name": "Окрас: белый (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: white (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -88,8 +88,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_WOLF_WHITE",
-    "name": "Окрас: белый",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: white",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -108,8 +108,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_WOLF_BROWN_TOP",
-    "name": "Окрас: бурый (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: brown (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -126,8 +126,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_WOLF_BROWN",
-    "name": "Окрас: бурый",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: brown",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -146,8 +146,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_FOX_ARCTIC_TOP",
-    "name": "Окрас: полярная (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: arctic (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -164,8 +164,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_FOX_ARCTIC",
-    "name": "Окрас: полярная",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: arctic",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -184,8 +184,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_FOX_SILVER_TOP",
-    "name": "Окрас: чернобурая (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: silver (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -202,8 +202,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_FOX_SILVER",
-    "name": "Окрас: чернобурая",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: silver",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -222,8 +222,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_FOX_SAND_TOP",
-    "name": "Окрас: песчаная (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: sandy (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -240,8 +240,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_FOX_SAND",
-    "name": "Окрас: песчаная",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: sandy",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -260,8 +260,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_CAT_ORANGE_TOP",
-    "name": "Окрас: рыжий (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: ginger (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -278,8 +278,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_CAT_ORANGE",
-    "name": "Окрас: рыжий",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: ginger",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -298,8 +298,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_CAT_BLACK_TOP",
-    "name": "Окрас: чёрный (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: black (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -316,8 +316,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_CAT_BLACK",
-    "name": "Окрас: чёрный",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: black",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -336,8 +336,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_CAT_SIAMESE_TOP",
-    "name": "Окрас: сиамский (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: siamese (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -354,8 +354,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_CAT_SIAMESE",
-    "name": "Окрас: сиамский",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: siamese",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -374,8 +374,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_RABBIT_BROWN_TOP",
-    "name": "Окрас: бурый (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: brown (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -392,8 +392,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_RABBIT_BROWN",
-    "name": "Окрас: бурый",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: brown",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -412,8 +412,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_RABBIT_GREY_TOP",
-    "name": "Окрас: серый (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: gray (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -430,8 +430,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_RABBIT_GREY",
-    "name": "Окрас: серый",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: gray",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -450,8 +450,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_RABBIT_BLACK_TOP",
-    "name": "Окрас: чёрный (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: black (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -468,8 +468,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_RABBIT_BLACK",
-    "name": "Окрас: чёрный",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: black",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -488,8 +488,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_BEAR_PANDA_TOP",
-    "name": "Окрас: панда (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: panda (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -506,8 +506,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_BEAR_PANDA",
-    "name": "Окрас: панда",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: panda",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -526,8 +526,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_BEAR_POLAR_TOP",
-    "name": "Окрас: белый (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: white (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -544,8 +544,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_BEAR_POLAR",
-    "name": "Окрас: белый",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: white",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -564,8 +564,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_BEAR_BLACK_TOP",
-    "name": "Окрас: чёрный (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: black (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -582,8 +582,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_BEAR_BLACK",
-    "name": "Окрас: чёрный",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: black",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -602,8 +602,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_RACCOON_RED_TOP",
-    "name": "Окрас: рыжий (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: ginger (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -620,8 +620,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_RACCOON_RED",
-    "name": "Окрас: рыжий",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: ginger",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -640,8 +640,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_RACCOON_WHITE_TOP",
-    "name": "Окрас: белый (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: white (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -658,8 +658,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_RACCOON_WHITE",
-    "name": "Окрас: белый",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: white",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -678,8 +678,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_LIZARD_BLUE_TOP",
-    "name": "Окрас: синий (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: blue (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -696,8 +696,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_LIZARD_BLUE",
-    "name": "Окрас: синий",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: blue",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -716,8 +716,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_LIZARD_RED_TOP",
-    "name": "Окрас: красный (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: red (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -734,8 +734,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_LIZARD_RED",
-    "name": "Окрас: красный",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: red",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -754,8 +754,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_LIZARD_SAND_TOP",
-    "name": "Окрас: песчаный (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: desert sand (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -772,8 +772,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_LIZARD_SAND",
-    "name": "Окрас: песчаный",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: desert sand",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -792,8 +792,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_DEER_WHITE_TOP",
-    "name": "Окрас: белый (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: white (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -810,8 +810,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_DEER_WHITE",
-    "name": "Окрас: белый",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: white",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -830,8 +830,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_DEER_DARK_TOP",
-    "name": "Окрас: тёмный (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: dark (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -848,8 +848,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_DEER_DARK",
-    "name": "Окрас: тёмный",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: dark",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -868,8 +868,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_FERRET_WHITE_TOP",
-    "name": "Окрас: белый (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: white (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -886,8 +886,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_FERRET_WHITE",
-    "name": "Окрас: белый",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: white",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -906,8 +906,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_FERRET_SABLE_TOP",
-    "name": "Окрас: тёмный (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: dark (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -924,8 +924,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_FERRET_SABLE",
-    "name": "Окрас: тёмный",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: dark",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -944,8 +944,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_SHARK_TIGER_TOP",
-    "name": "Окрас: тигровая (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: tiger (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -962,8 +962,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_SHARK_TIGER",
-    "name": "Окрас: тигровая",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: tiger",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -982,8 +982,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_SHARK_DARK_TOP",
-    "name": "Окрас: тёмная (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: dusky (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -1000,8 +1000,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_SHARK_DARK",
-    "name": "Окрас: тёмная",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: dusky",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -1020,8 +1020,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_DRAGON_BLACK_TOP",
-    "name": "Окрас: чёрный (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: black (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -1038,8 +1038,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_DRAGON_BLACK",
-    "name": "Окрас: чёрный",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: black",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -1058,8 +1058,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_DRAGON_GOLD_TOP",
-    "name": "Окрас: золотой (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: gold (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -1076,8 +1076,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_DRAGON_GOLD",
-    "name": "Окрас: золотой",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: gold",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -1096,8 +1096,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_DRAGON_ICE_TOP",
-    "name": "Окрас: ледяной (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: ice (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -1114,8 +1114,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_DRAGON_ICE",
-    "name": "Окрас: ледяной",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: ice",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -1134,8 +1134,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_BAT_WHITE_TOP",
-    "name": "Окрас: белый (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: white (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -1152,8 +1152,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_BAT_WHITE",
-    "name": "Окрас: белый",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: white",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -1172,8 +1172,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_BAT_BLACK_TOP",
-    "name": "Окрас: чёрный (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: black (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -1190,8 +1190,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_BAT_BLACK",
-    "name": "Окрас: чёрный",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: black",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -1210,8 +1210,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_HYENA_STRIPED_TOP",
-    "name": "Окрас: полосатая (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: striped (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -1228,8 +1228,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_HYENA_STRIPED",
-    "name": "Окрас: полосатая",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: striped",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],
@@ -1248,8 +1248,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_HYENA_DARK_TOP",
-    "name": "Окрас: тёмная (уши и хвост)",
-    "description": "Часть окраса, добавляется сама.",
+    "name": "Coat: dusky (ears and tail)",
+    "description": "Part of a coat color, added automatically.",
     "category": [
       "FURRY"
     ],
@@ -1266,8 +1266,8 @@
   {
     "type": "mutation",
     "id": "FURRY_COAT_HYENA_DARK",
-    "name": "Окрас: тёмная",
-    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "name": "Coat: dusky",
+    "description": "The color of your fur, scales or skin.  Looks only, it does not affect your abilities.",
     "category": [
       "FURRY"
     ],

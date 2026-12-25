@@ -2,8 +2,8 @@
   {
     "type": "mutation",
     "id": "FURRY_WOLF",
-    "name": "Волк-фурри",
-    "description": "Ты антропоморфный волк: густая шкура, острые уши, пушистый хвост и сильные лапы. Сила +1, запас сил +15%. Но такому телу нужно на 25% больше еды.",
+    "name": "Wolf Furry",
+    "description": "You are an anthropomorphic wolf: thick pelt, pointed ears, fluffy tail and strong paws.  Strength +1, stamina +15%.  But a body like this needs 25% more food.",
     "points": 0,
     "mixed_effect": true,
     "valid": false,
@@ -36,8 +36,8 @@
   {
     "type": "mutation",
     "id": "FURRY_WOLF_SENSES",
-    "name": "Волчий нюх",
-    "description": "Ты чуешь живых и мёртвых за 12 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "name": "Wolf Nose",
+    "description": "You can smell the living and the dead up to 12 tiles away, even through walls.  Robots have no scent.  Your nose does not work in smoke or underwater.",
     "points": 0,
     "valid": false,
     "purifiable": false,
@@ -83,7 +83,7 @@
                 "id": "infrared_creature",
                 "symbol": "?",
                 "color": "c_yellow",
-                "text": "Ты чуешь здесь чей-то запах."
+                "text": "You smell someone here."
               }
             ]
           }
@@ -94,8 +94,8 @@
   {
     "type": "mutation",
     "id": "FURRY_FOX",
-    "name": "Лис-фурри",
-    "description": "Ты антропоморфный лис: пышная шубка, острые уши и огромный хвост. Ловкость +1, восприятие +1, и людям ты симпатичен. Но кость у лис тонкая: здоровье -15%, переносимый вес -15%.",
+    "name": "Fox Furry",
+    "description": "You are an anthropomorphic fox: lush coat, pointed ears and a huge tail.  Dexterity +1, perception +1, and people find you charming.  But foxes are fine-boned: health -15%, carry weight -15%.",
     "points": 0,
     "mixed_effect": true,
     "valid": false,
@@ -130,8 +130,8 @@
   {
     "type": "mutation",
     "id": "FURRY_FOX_SENSES",
-    "name": "Лисий нюх",
-    "description": "Ты чуешь живых и мёртвых за 9 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "name": "Fox Nose",
+    "description": "You can smell the living and the dead up to 9 tiles away, even through walls.  Robots have no scent.  Your nose does not work in smoke or underwater.",
     "points": 0,
     "valid": false,
     "purifiable": false,
@@ -177,7 +177,7 @@
                 "id": "infrared_creature",
                 "symbol": "?",
                 "color": "c_yellow",
-                "text": "Ты чуешь здесь чей-то запах."
+                "text": "You smell someone here."
               }
             ]
           }
@@ -188,8 +188,8 @@
   {
     "type": "mutation",
     "id": "FURRY_CAT",
-    "name": "Кот-фурри",
-    "description": "Ты антропоморфный кот: гладкая шёрстка, мягкие лапки и длинный хвост. Ловкость +2, и людям ты симпатичен. Но кошки не бегают долго: запас сил -15%.",
+    "name": "Cat Furry",
+    "description": "You are an anthropomorphic cat: sleek fur, soft paws and a long tail.  Dexterity +2, and people find you charming.  But cats are not long-distance runners: stamina -15%.",
     "points": 0,
     "mixed_effect": true,
     "valid": false,
@@ -216,8 +216,8 @@
   {
     "type": "mutation",
     "id": "FURRY_CAT_SENSES",
-    "name": "Кошачий нюх",
-    "description": "Ты чуешь живых и мёртвых за 5 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "name": "Cat Nose",
+    "description": "You can smell the living and the dead up to 5 tiles away, even through walls.  Robots have no scent.  Your nose does not work in smoke or underwater.",
     "points": 0,
     "valid": false,
     "purifiable": false,
@@ -263,7 +263,7 @@
                 "id": "infrared_creature",
                 "symbol": "?",
                 "color": "c_yellow",
-                "text": "Ты чуешь здесь чей-то запах."
+                "text": "You smell someone here."
               }
             ]
           }
@@ -274,8 +274,8 @@
   {
     "type": "mutation",
     "id": "FURRY_RABBIT",
-    "name": "Кролик-фурри",
-    "description": "Ты антропоморфный кролик: мягкая шубка, длинные уши и хвостик-помпон. Ловкость +1, запас сил +25%, и людям ты симпатичен. Но кролик не боец: сила -1, здоровье -10%.",
+    "name": "Rabbit Furry",
+    "description": "You are an anthropomorphic rabbit: soft coat, long ears and a pompom tail.  Dexterity +1, stamina +25%, and people find you charming.  But rabbits are no fighters: strength -1, health -10%.",
     "points": 0,
     "mixed_effect": true,
     "valid": false,
@@ -310,8 +310,8 @@
   {
     "type": "mutation",
     "id": "FURRY_RABBIT_SENSES",
-    "name": "Кроличий нюх",
-    "description": "Ты чуешь живых и мёртвых за 6 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "name": "Bunny Nose",
+    "description": "You can smell the living and the dead up to 6 tiles away, even through walls.  Robots have no scent.  Your nose does not work in smoke or underwater.",
     "points": 0,
     "valid": false,
     "purifiable": false,
@@ -357,7 +357,7 @@
                 "id": "infrared_creature",
                 "symbol": "?",
                 "color": "c_yellow",
-                "text": "Ты чуешь здесь чей-то запах."
+                "text": "You smell someone here."
               }
             ]
           }
@@ -368,8 +368,8 @@
   {
     "type": "mutation",
     "id": "FURRY_BEAR",
-    "name": "Медведь-фурри",
-    "description": "Ты антропоморфный медведь: огромная туша, круглые уши и тяжёлые лапы. Сила +3, здоровье +15%. Но ты неуклюжий и прожорливый: ловкость -1, любые движения на 10% медленнее, еды нужно на 40% больше.",
+    "name": "Bear Furry",
+    "description": "You are an anthropomorphic bear: massive body, round ears and heavy paws.  Strength +3, health +15%.  But you are clumsy and ravenous: dexterity -1, all movement is 10% slower, and you need 40% more food.",
     "points": 0,
     "mixed_effect": true,
     "valid": false,
@@ -407,8 +407,8 @@
   {
     "type": "mutation",
     "id": "FURRY_BEAR_SENSES",
-    "name": "Медвежий нюх",
-    "description": "Ты чуешь живых и мёртвых за 14 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "name": "Bear Nose",
+    "description": "You can smell the living and the dead up to 14 tiles away, even through walls.  Robots have no scent.  Your nose does not work in smoke or underwater.",
     "points": 0,
     "valid": false,
     "purifiable": false,
@@ -454,7 +454,7 @@
                 "id": "infrared_creature",
                 "symbol": "?",
                 "color": "c_yellow",
-                "text": "Ты чуешь здесь чей-то запах."
+                "text": "You smell someone here."
               }
             ]
           }
@@ -465,8 +465,8 @@
   {
     "type": "mutation",
     "id": "FURRY_RACCOON",
-    "name": "Енот-фурри",
-    "description": "Ты антропоморфный енот: тёмная маска на мордочке, полосатый хвост и ловкие пальцы. Ловкость +1, интеллект +1, и людям ты симпатичен. Но ты мелкий и вечно голодный: сила -1, еды нужно на 20% больше.",
+    "name": "Raccoon Furry",
+    "description": "You are an anthropomorphic raccoon: masked face, ringed tail and nimble fingers.  Dexterity +1, intelligence +1, and people find you charming.  But you are small and always hungry: strength -1, and you need 20% more food.",
     "points": 0,
     "mixed_effect": true,
     "valid": false,
@@ -501,8 +501,8 @@
   {
     "type": "mutation",
     "id": "FURRY_RACCOON_SENSES",
-    "name": "Енотий нюх",
-    "description": "Ты чуешь живых и мёртвых за 8 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "name": "Raccoon Nose",
+    "description": "You can smell the living and the dead up to 8 tiles away, even through walls.  Robots have no scent.  Your nose does not work in smoke or underwater.",
     "points": 0,
     "valid": false,
     "purifiable": false,
@@ -548,7 +548,7 @@
                 "id": "infrared_creature",
                 "symbol": "?",
                 "color": "c_yellow",
-                "text": "Ты чуешь здесь чей-то запах."
+                "text": "You smell someone here."
               }
             ]
           }
@@ -559,8 +559,8 @@
   {
     "type": "mutation",
     "id": "FURRY_LIZARD",
-    "name": "Ящер-фурри",
-    "description": "Ты антропоморфный ящер: крепкая чешуя, гребень на голове и толстый хвост. Сила +1. Но с людьми тебе трудно: убеждать их заметно сложнее.",
+    "name": "Lizard Furry",
+    "description": "You are an anthropomorphic lizard: tough scales, a crest on your head and a thick tail.  Strength +1.  But people are hard for you to deal with: persuading them is noticeably harder.",
     "points": 0,
     "mixed_effect": true,
     "valid": false,
@@ -586,8 +586,8 @@
   {
     "type": "mutation",
     "id": "FURRY_LIZARD_SENSES",
-    "name": "Чуткий язык",
-    "description": "Ты чуешь живых и мёртвых за 7 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "name": "Keen Tongue",
+    "description": "You can smell the living and the dead up to 7 tiles away, even through walls.  Robots have no scent.  Your nose does not work in smoke or underwater.",
     "points": 0,
     "valid": false,
     "purifiable": false,
@@ -633,7 +633,7 @@
                 "id": "infrared_creature",
                 "symbol": "?",
                 "color": "c_yellow",
-                "text": "Ты чуешь здесь чей-то запах."
+                "text": "You smell someone here."
               }
             ]
           }
@@ -644,8 +644,8 @@
   {
     "type": "mutation",
     "id": "FURRY_DEER",
-    "name": "Олень-фурри",
-    "description": "Ты антропоморфный олень: ветвистые рога, чуткие уши и пятнышки на шёрстке. Восприятие +2, запас сил +20%, слух в полтора раза острее, и людям ты симпатичен. Но олень не боец: здоровье -15%. Рога шлемам не мешают.",
+    "name": "Deer Furry",
+    "description": "You are an anthropomorphic deer: branching antlers, keen ears and a spotted coat.  Perception +2, stamina +20%, hearing is one and a half times sharper, and people find you charming.  But deer are no fighters: health -15%.  Your antlers do not get in the way of helmets.",
     "mixed_effect": true,
     "points": 0,
     "valid": false,
@@ -680,8 +680,8 @@
   {
     "type": "mutation",
     "id": "FURRY_DEER_SENSES",
-    "name": "Олений нюх",
-    "description": "Ты чуешь живых и мёртвых за 7 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "name": "Deer Nose",
+    "description": "You can smell the living and the dead up to 7 tiles away, even through walls.  Robots have no scent.  Your nose does not work in smoke or underwater.",
     "points": 0,
     "valid": false,
     "purifiable": false,
@@ -727,7 +727,7 @@
                 "id": "infrared_creature",
                 "symbol": "?",
                 "color": "c_yellow",
-                "text": "Ты чуешь здесь чей-то запах."
+                "text": "You smell someone here."
               }
             ]
           }
@@ -738,8 +738,8 @@
   {
     "type": "mutation",
     "id": "FURRY_FERRET",
-    "name": "Хорёк-фурри",
-    "description": "Ты антропоморфный хорёк: гибкое тело, круглые ушки и пушистый хвост. Ловкость +2, любые движения на 10% быстрее. Но ты маленький и вечно голодный: здоровье -15%, унести можешь на 20% меньше, еды нужно на 25% больше.",
+    "name": "Ferret Furry",
+    "description": "You are an anthropomorphic ferret: flexible body, round little ears and a fluffy tail.  Dexterity +2, all movement is 10% faster.  But you are small and always hungry: health -15%, you can carry 20% less, and you need 25% more food.",
     "mixed_effect": true,
     "points": 0,
     "valid": false,
@@ -777,8 +777,8 @@
   {
     "type": "mutation",
     "id": "FURRY_FERRET_SENSES",
-    "name": "Хорьковый нюх",
-    "description": "Ты чуешь живых и мёртвых за 9 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "name": "Ferret Nose",
+    "description": "You can smell the living and the dead up to 9 tiles away, even through walls.  Robots have no scent.  Your nose does not work in smoke or underwater.",
     "points": 0,
     "valid": false,
     "purifiable": false,
@@ -824,7 +824,7 @@
                 "id": "infrared_creature",
                 "symbol": "?",
                 "color": "c_yellow",
-                "text": "Ты чуешь здесь чей-то запах."
+                "text": "You smell someone here."
               }
             ]
           }
@@ -835,8 +835,8 @@
   {
     "type": "mutation",
     "id": "FURRY_SHARK",
-    "name": "Акула-фурри",
-    "description": "Ты антропоморфная акула: плотная кожа, плавник на голове и жабры на шее. Сила +2, здоровье +10%, плаваешь вдвое быстрее и дышишь под водой. Но на суше тебе тяжелее: движения на 5% медленнее, еды нужно на 20% больше, и люди тебя побаиваются.",
+    "name": "Shark Furry",
+    "description": "You are an anthropomorphic shark: thick skin, a fin on your head and gills on your neck.  Strength +2, health +10%, you swim twice as fast and breathe underwater.  But life on land is harder: movement is 5% slower, you need 20% more food, and people are a bit afraid of you.",
     "mixed_effect": true,
     "points": 0,
     "valid": false,
@@ -881,8 +881,8 @@
   {
     "type": "mutation",
     "id": "FURRY_SHARK_SENSES",
-    "name": "Чутьё акулы",
-    "description": "Ты чувствуешь слабые токи живых и мёртвых тел за 8 клеток, даже за стеной. Работает и под водой, и в дыму. Роботов так не почуять.",
+    "name": "Shark Sense",
+    "description": "You feel the faint electric fields of living and dead bodies up to 8 tiles away, even through walls.  It works underwater and in smoke.  Robots can not be sensed this way.",
     "points": 0,
     "valid": false,
     "purifiable": false,
@@ -917,7 +917,7 @@
                 "id": "infrared_creature",
                 "symbol": "?",
                 "color": "c_yellow",
-                "text": "Ты чувствуешь здесь чьё-то тело."
+                "text": "You sense a body here."
               }
             ]
           }
@@ -928,8 +928,8 @@
   {
     "type": "mutation",
     "id": "FURRY_DRAGON",
-    "name": "Дракон-фурри",
-    "description": "Ты антропоморфный дракон: чешуя, рога, хвост и маленькие крылья, летать на них нельзя. Сила +2, восприятие +1, огонь и жар жгут тебя вдвое слабее. Но такое тело дорого обходится: еды нужно на 50% больше, ловкость -1.",
+    "name": "Dragon Furry",
+    "description": "You are an anthropomorphic dragon: scales, horns, a tail and small wings that can not carry you.  Strength +2, perception +1, and fire and heat burn you half as much.  But such a body comes at a price: you need 50% more food, dexterity -1.",
     "mixed_effect": true,
     "points": 0,
     "valid": false,
@@ -972,8 +972,8 @@
   {
     "type": "mutation",
     "id": "FURRY_DRAGON_SENSES",
-    "name": "Драконье чутьё",
-    "description": "Ты чуешь живых и мёртвых за 9 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "name": "Dragon Sense",
+    "description": "You can smell the living and the dead up to 9 tiles away, even through walls.  Robots have no scent.  Your nose does not work in smoke or underwater.",
     "points": 0,
     "valid": false,
     "purifiable": false,
@@ -1019,7 +1019,7 @@
                 "id": "infrared_creature",
                 "symbol": "?",
                 "color": "c_yellow",
-                "text": "Ты чуешь здесь чей-то запах."
+                "text": "You smell someone here."
               }
             ]
           }
@@ -1030,8 +1030,8 @@
   {
     "type": "mutation",
     "id": "FURRY_BAT",
-    "name": "Летучая мышь-фурри",
-    "description": "Ты антропоморфная летучая мышь: огромные уши и кожистые крылья за спиной, летать на них нельзя. Ловкость +1, восприятие +1, слух втрое острее. Но кости у тебя тонкие: сила -2, здоровье -15%.",
+    "name": "Bat Furry",
+    "description": "You are an anthropomorphic bat: huge ears and leathery wings on your back that can not carry you.  Dexterity +1, perception +1, hearing is three times sharper.  But your bones are thin: strength -2, health -15%.",
     "mixed_effect": true,
     "points": 0,
     "valid": false,
@@ -1069,8 +1069,8 @@
   {
     "type": "mutation",
     "id": "FURRY_BAT_SENSES",
-    "name": "Эхолокация",
-    "description": "Ты слышишь эхо от живых и мёртвых за 12 клеток, даже за стеной. Роботов так не различить. Под водой и если ты оглох, не работает.",
+    "name": "Echolocation",
+    "description": "You hear echoes from the living and the dead up to 12 tiles away, even through walls.  Robots can not be told apart this way.  It does not work underwater or while you are deaf.",
     "points": 0,
     "valid": false,
     "purifiable": false,
@@ -1115,7 +1115,7 @@
                 "id": "infrared_creature",
                 "symbol": "?",
                 "color": "c_yellow",
-                "text": "Эхо говорит, что здесь кто-то есть."
+                "text": "The echo tells you someone is here."
               }
             ]
           }
@@ -1126,8 +1126,8 @@
   {
     "type": "mutation",
     "id": "FURRY_HYENA",
-    "name": "Гиена-фурри",
-    "description": "Ты антропоморфная гиена: короткая жёсткая грива и недобрый смешок. Сила +2, запас сил +15%, боль чувствуешь на 20% слабее. Но еды нужно на 30% больше, а людей ты скорее пугаешь, чем располагаешь.",
+    "name": "Hyena Furry",
+    "description": "You are an anthropomorphic hyena: a short bristly mane and an unkind giggle.  Strength +2, stamina +15%, you feel 20% less pain.  But you need 30% more food, and you scare people more than you charm them.",
     "mixed_effect": true,
     "points": 0,
     "valid": false,
@@ -1165,8 +1165,8 @@
   {
     "type": "mutation",
     "id": "FURRY_HYENA_SENSES",
-    "name": "Нюх гиены",
-    "description": "Ты чуешь живых и мёртвых за 11 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "name": "Hyena Nose",
+    "description": "You can smell the living and the dead up to 11 tiles away, even through walls.  Robots have no scent.  Your nose does not work in smoke or underwater.",
     "points": 0,
     "valid": false,
     "purifiable": false,
@@ -1212,7 +1212,7 @@
                 "id": "infrared_creature",
                 "symbol": "?",
                 "color": "c_yellow",
-                "text": "Ты чуешь здесь чей-то запах."
+                "text": "You smell someone here."
               }
             ]
           }

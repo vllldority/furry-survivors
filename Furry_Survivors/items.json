@@ -7,9 +7,10 @@
     ],
     "category": "clothing",
     "name": {
-      "str_sp": "ошейник с жетоном"
+      "str": "collar with a tag",
+      "str_pl": "collars with tags"
     },
-    "description": "Прочный кожаный ошейник с круглым жетоном. На жетоне можно выцарапать имя, чтобы тебя точно ни с кем не перепутали.",
+    "description": "A sturdy leather collar with a round tag.  You could scratch a name on it, so nobody ever mixes you up with someone else.",
     "weight": "90 g",
     "volume": "100 ml",
     "price": "15 USD",
@@ -31,9 +32,9 @@
     ],
     "category": "clothing",
     "name": {
-      "str_sp": "бандана с лапками"
+      "str": "paw print bandana"
     },
-    "description": "Синяя бандана с белыми отпечатками лап. Носится на шее, рот и нос не закрывает.",
+    "description": "A blue bandana with white paw prints.  Worn around the neck, it does not cover your mouth or nose.",
     "weight": "35 g",
     "volume": "200 ml",
     "price": "8 USD",
@@ -55,9 +56,9 @@
     ],
     "category": "armor",
     "name": {
-      "str_sp": "броня для хвоста"
+      "str": "tail guard"
     },
-    "description": "Кожаный рукав со стальными пластинами. Надевается на хвост, гнётся вместе с ним и спасает его от зубов и дверей. Без хвоста носить не получится.",
+    "description": "A leather sleeve with steel plates.  It slips over your tail, bends along with it and saves it from teeth and doors.  You need a tail to wear it.",
     "weight": "650 g",
     "volume": "1500 ml",
     "price": "60 USD",
@@ -104,9 +105,10 @@
     ],
     "category": "tools",
     "name": {
-      "str_sp": "щётка для шерсти"
+      "str": "fur brush",
+      "str_pl": "fur brushes"
     },
-    "description": "Удобная щётка с мягкой ручкой. Вычёсывает шерсть, а чешую и кожу полирует до блеска. Ухоженным фурри и жить веселее.",
+    "description": "A comfy brush with a soft handle.  It combs out fur and polishes scales and skin to a shine.  Life is more fun for a well-groomed furry.",
     "weight": "120 g",
     "volume": "350 ml",
     "longest_side": "20 cm",
@@ -121,8 +123,8 @@
     "color": "brown",
     "use_action": {
       "type": "effect_on_conditions",
-      "description": "Привести шёрстку в порядок (10 минут, раз в 6 часов).",
-      "menu_text": "Расчесаться",
+      "description": "Groom yourself (10 minutes, once every 6 hours).",
+      "menu_text": "Groom yourself",
       "effect_on_conditions": [
         "EOC_FURRY_BRUSH"
       ]
@@ -131,7 +133,7 @@
   {
     "type": "morale_type",
     "id": "morale_furry_groomed",
-    "text": "Ухоженная шёрстка"
+    "text": "Well-Groomed Coat"
   },
   {
     "type": "effect_on_condition",
@@ -179,13 +181,13 @@
               "decay_start": "3 hours"
             },
             {
-              "u_message": "Ты приводишь себя в порядок от ушей до хвоста. Совсем другое дело!",
+              "u_message": "You groom yourself from ears to tail.  Much better!",
               "type": "good"
             }
           ],
           "false_effect": [
             {
-              "u_message": "Ты и так отлично выглядишь. Попробуй позже."
+              "u_message": "You already look great.  Try again later."
             }
           ]
         }
@@ -193,7 +195,7 @@
     ],
     "false_effect": [
       {
-        "u_message": "Щётка сделана для шерсти и чешуи, а у тебя нет ни того, ни другого."
+        "u_message": "This brush is made for fur and scales, and you have neither."
       }
     ]
   },
