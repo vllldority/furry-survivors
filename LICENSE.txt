@@ -1,0 +1,14 @@
+Furry Survivors, a mod for Cataclysm: Dark Days Ahead
+Author: vllldority
+
+This mod, including its JSON files and sprites, is licensed under the
+Creative Commons Attribution-ShareAlike 3.0 Unported License.
+To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/3.0/
+
+The sprites in Furry_Survivors/furry_chibi.png are modified from the Chibi Ultica
+tileset (based on MSXotto+ and Ultica) by the CDDA-Tilesets contributors:
+https://github.com/I-am-Erk/CDDA-Tilesets (CC BY-SA 3.0).
+Changes: recolored bodies and new ears, tails, muzzles, horns, wings, fins and items.
+
+Some JSON is adapted from Cataclysm: Dark Days Ahead by CleverRaven and contributors:
+https://github.com/CleverRaven/Cataclysm-DDA (CC BY-SA 3.0).

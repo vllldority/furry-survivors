@@ -1,0 +1,1340 @@
+[
+  {
+    "type": "mutation",
+    "id": "FURRY_WOLF",
+    "name": "Волк-фурри",
+    "description": "Ты антропоморфный волк: густая шкура, острые уши, пушистый хвост и сильные лапы. Сила +1, запас сил +15%. Но такому телу нужно на 25% больше еды.",
+    "points": 0,
+    "mixed_effect": true,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "STRENGTH",
+            "add": 1
+          },
+          {
+            "value": "MAX_STAMINA",
+            "multiply": 0.15
+          },
+          {
+            "value": "METABOLISM",
+            "multiply": 0.25
+          }
+        ]
+      }
+    ],
+    "social_modifiers": {
+      "intimidate": 6
+    },
+    "visibility": 10
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_WOLF_SENSES",
+    "name": "Волчий нюх",
+    "description": "Ты чуешь живых и мёртвых за 12 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "condition": {
+          "not": {
+            "or": [
+              {
+                "u_has_effect": "smoke",
+                "bodypart": "mouth"
+              },
+              "u_is_underwater"
+            ]
+          }
+        },
+        "special_vision": [
+          {
+            "condition": {
+              "not": {
+                "or": [
+                  {
+                    "npc_has_species": "ROBOT"
+                  },
+                  {
+                    "npc_has_species": "ROBOT_FLYING"
+                  },
+                  {
+                    "npc_has_species": "NETHER_EMANATION"
+                  },
+                  {
+                    "npc_has_species": "HALLUCINATION"
+                  },
+                  "npc_is_underwater"
+                ]
+              }
+            },
+            "distance": 12,
+            "descriptions": [
+              {
+                "id": "infrared_creature",
+                "symbol": "?",
+                "color": "c_yellow",
+                "text": "Ты чуешь здесь чей-то запах."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_FOX",
+    "name": "Лис-фурри",
+    "description": "Ты антропоморфный лис: пышная шубка, острые уши и огромный хвост. Ловкость +1, восприятие +1, и людям ты симпатичен. Но кость у лис тонкая: здоровье -15%, переносимый вес -15%.",
+    "points": 0,
+    "mixed_effect": true,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "visibility": 10,
+    "ugliness": -8,
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "DEXTERITY",
+            "add": 1
+          },
+          {
+            "value": "PERCEPTION",
+            "add": 1
+          },
+          {
+            "value": "MAX_HP",
+            "multiply": -0.15
+          },
+          {
+            "value": "CARRY_WEIGHT",
+            "multiply": -0.15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_FOX_SENSES",
+    "name": "Лисий нюх",
+    "description": "Ты чуешь живых и мёртвых за 9 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "condition": {
+          "not": {
+            "or": [
+              {
+                "u_has_effect": "smoke",
+                "bodypart": "mouth"
+              },
+              "u_is_underwater"
+            ]
+          }
+        },
+        "special_vision": [
+          {
+            "condition": {
+              "not": {
+                "or": [
+                  {
+                    "npc_has_species": "ROBOT"
+                  },
+                  {
+                    "npc_has_species": "ROBOT_FLYING"
+                  },
+                  {
+                    "npc_has_species": "NETHER_EMANATION"
+                  },
+                  {
+                    "npc_has_species": "HALLUCINATION"
+                  },
+                  "npc_is_underwater"
+                ]
+              }
+            },
+            "distance": 9,
+            "descriptions": [
+              {
+                "id": "infrared_creature",
+                "symbol": "?",
+                "color": "c_yellow",
+                "text": "Ты чуешь здесь чей-то запах."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_CAT",
+    "name": "Кот-фурри",
+    "description": "Ты антропоморфный кот: гладкая шёрстка, мягкие лапки и длинный хвост. Ловкость +2, и людям ты симпатичен. Но кошки не бегают долго: запас сил -15%.",
+    "points": 0,
+    "mixed_effect": true,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "visibility": 10,
+    "ugliness": -8,
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "DEXTERITY",
+            "add": 2
+          },
+          {
+            "value": "MAX_STAMINA",
+            "multiply": -0.15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_CAT_SENSES",
+    "name": "Кошачий нюх",
+    "description": "Ты чуешь живых и мёртвых за 5 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "condition": {
+          "not": {
+            "or": [
+              {
+                "u_has_effect": "smoke",
+                "bodypart": "mouth"
+              },
+              "u_is_underwater"
+            ]
+          }
+        },
+        "special_vision": [
+          {
+            "condition": {
+              "not": {
+                "or": [
+                  {
+                    "npc_has_species": "ROBOT"
+                  },
+                  {
+                    "npc_has_species": "ROBOT_FLYING"
+                  },
+                  {
+                    "npc_has_species": "NETHER_EMANATION"
+                  },
+                  {
+                    "npc_has_species": "HALLUCINATION"
+                  },
+                  "npc_is_underwater"
+                ]
+              }
+            },
+            "distance": 5,
+            "descriptions": [
+              {
+                "id": "infrared_creature",
+                "symbol": "?",
+                "color": "c_yellow",
+                "text": "Ты чуешь здесь чей-то запах."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_RABBIT",
+    "name": "Кролик-фурри",
+    "description": "Ты антропоморфный кролик: мягкая шубка, длинные уши и хвостик-помпон. Ловкость +1, запас сил +25%, и людям ты симпатичен. Но кролик не боец: сила -1, здоровье -10%.",
+    "points": 0,
+    "mixed_effect": true,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "visibility": 10,
+    "ugliness": -8,
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "DEXTERITY",
+            "add": 1
+          },
+          {
+            "value": "MAX_STAMINA",
+            "multiply": 0.25
+          },
+          {
+            "value": "STRENGTH",
+            "add": -1
+          },
+          {
+            "value": "MAX_HP",
+            "multiply": -0.1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_RABBIT_SENSES",
+    "name": "Кроличий нюх",
+    "description": "Ты чуешь живых и мёртвых за 6 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "condition": {
+          "not": {
+            "or": [
+              {
+                "u_has_effect": "smoke",
+                "bodypart": "mouth"
+              },
+              "u_is_underwater"
+            ]
+          }
+        },
+        "special_vision": [
+          {
+            "condition": {
+              "not": {
+                "or": [
+                  {
+                    "npc_has_species": "ROBOT"
+                  },
+                  {
+                    "npc_has_species": "ROBOT_FLYING"
+                  },
+                  {
+                    "npc_has_species": "NETHER_EMANATION"
+                  },
+                  {
+                    "npc_has_species": "HALLUCINATION"
+                  },
+                  "npc_is_underwater"
+                ]
+              }
+            },
+            "distance": 6,
+            "descriptions": [
+              {
+                "id": "infrared_creature",
+                "symbol": "?",
+                "color": "c_yellow",
+                "text": "Ты чуешь здесь чей-то запах."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_BEAR",
+    "name": "Медведь-фурри",
+    "description": "Ты антропоморфный медведь: огромная туша, круглые уши и тяжёлые лапы. Сила +3, здоровье +15%. Но ты неуклюжий и прожорливый: ловкость -1, любые движения на 10% медленнее, еды нужно на 40% больше.",
+    "points": 0,
+    "mixed_effect": true,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "STRENGTH",
+            "add": 3
+          },
+          {
+            "value": "MAX_HP",
+            "multiply": 0.15
+          },
+          {
+            "value": "DEXTERITY",
+            "add": -1
+          },
+          {
+            "value": "MOVE_COST",
+            "multiply": 0.1
+          },
+          {
+            "value": "METABOLISM",
+            "multiply": 0.4
+          }
+        ]
+      }
+    ],
+    "visibility": 10
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_BEAR_SENSES",
+    "name": "Медвежий нюх",
+    "description": "Ты чуешь живых и мёртвых за 14 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "condition": {
+          "not": {
+            "or": [
+              {
+                "u_has_effect": "smoke",
+                "bodypart": "mouth"
+              },
+              "u_is_underwater"
+            ]
+          }
+        },
+        "special_vision": [
+          {
+            "condition": {
+              "not": {
+                "or": [
+                  {
+                    "npc_has_species": "ROBOT"
+                  },
+                  {
+                    "npc_has_species": "ROBOT_FLYING"
+                  },
+                  {
+                    "npc_has_species": "NETHER_EMANATION"
+                  },
+                  {
+                    "npc_has_species": "HALLUCINATION"
+                  },
+                  "npc_is_underwater"
+                ]
+              }
+            },
+            "distance": 14,
+            "descriptions": [
+              {
+                "id": "infrared_creature",
+                "symbol": "?",
+                "color": "c_yellow",
+                "text": "Ты чуешь здесь чей-то запах."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_RACCOON",
+    "name": "Енот-фурри",
+    "description": "Ты антропоморфный енот: тёмная маска на мордочке, полосатый хвост и ловкие пальцы. Ловкость +1, интеллект +1, и людям ты симпатичен. Но ты мелкий и вечно голодный: сила -1, еды нужно на 20% больше.",
+    "points": 0,
+    "mixed_effect": true,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "visibility": 10,
+    "ugliness": -8,
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "DEXTERITY",
+            "add": 1
+          },
+          {
+            "value": "INTELLIGENCE",
+            "add": 1
+          },
+          {
+            "value": "STRENGTH",
+            "add": -1
+          },
+          {
+            "value": "METABOLISM",
+            "multiply": 0.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_RACCOON_SENSES",
+    "name": "Енотий нюх",
+    "description": "Ты чуешь живых и мёртвых за 8 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "condition": {
+          "not": {
+            "or": [
+              {
+                "u_has_effect": "smoke",
+                "bodypart": "mouth"
+              },
+              "u_is_underwater"
+            ]
+          }
+        },
+        "special_vision": [
+          {
+            "condition": {
+              "not": {
+                "or": [
+                  {
+                    "npc_has_species": "ROBOT"
+                  },
+                  {
+                    "npc_has_species": "ROBOT_FLYING"
+                  },
+                  {
+                    "npc_has_species": "NETHER_EMANATION"
+                  },
+                  {
+                    "npc_has_species": "HALLUCINATION"
+                  },
+                  "npc_is_underwater"
+                ]
+              }
+            },
+            "distance": 8,
+            "descriptions": [
+              {
+                "id": "infrared_creature",
+                "symbol": "?",
+                "color": "c_yellow",
+                "text": "Ты чуешь здесь чей-то запах."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_LIZARD",
+    "name": "Ящер-фурри",
+    "description": "Ты антропоморфный ящер: крепкая чешуя, гребень на голове и толстый хвост. Сила +1. Но с людьми тебе трудно: убеждать их заметно сложнее.",
+    "points": 0,
+    "mixed_effect": true,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "social_modifiers": {
+      "persuade": -10,
+      "intimidate": 20
+    },
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "STRENGTH",
+            "add": 1
+          }
+        ]
+      }
+    ],
+    "visibility": 10
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_LIZARD_SENSES",
+    "name": "Чуткий язык",
+    "description": "Ты чуешь живых и мёртвых за 7 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "condition": {
+          "not": {
+            "or": [
+              {
+                "u_has_effect": "smoke",
+                "bodypart": "mouth"
+              },
+              "u_is_underwater"
+            ]
+          }
+        },
+        "special_vision": [
+          {
+            "condition": {
+              "not": {
+                "or": [
+                  {
+                    "npc_has_species": "ROBOT"
+                  },
+                  {
+                    "npc_has_species": "ROBOT_FLYING"
+                  },
+                  {
+                    "npc_has_species": "NETHER_EMANATION"
+                  },
+                  {
+                    "npc_has_species": "HALLUCINATION"
+                  },
+                  "npc_is_underwater"
+                ]
+              }
+            },
+            "distance": 7,
+            "descriptions": [
+              {
+                "id": "infrared_creature",
+                "symbol": "?",
+                "color": "c_yellow",
+                "text": "Ты чуешь здесь чей-то запах."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_DEER",
+    "name": "Олень-фурри",
+    "description": "Ты антропоморфный олень: ветвистые рога, чуткие уши и пятнышки на шёрстке. Восприятие +2, запас сил +20%, слух в полтора раза острее, и людям ты симпатичен. Но олень не боец: здоровье -15%. Рога шлемам не мешают.",
+    "mixed_effect": true,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "visibility": 10,
+    "ugliness": -8,
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "PERCEPTION",
+            "add": 2
+          },
+          {
+            "value": "MAX_STAMINA",
+            "multiply": 0.2
+          },
+          {
+            "value": "HEARING_MULT",
+            "multiply": 0.5
+          },
+          {
+            "value": "MAX_HP",
+            "multiply": -0.15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_DEER_SENSES",
+    "name": "Олений нюх",
+    "description": "Ты чуешь живых и мёртвых за 7 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "condition": {
+          "not": {
+            "or": [
+              {
+                "u_has_effect": "smoke",
+                "bodypart": "mouth"
+              },
+              "u_is_underwater"
+            ]
+          }
+        },
+        "special_vision": [
+          {
+            "condition": {
+              "not": {
+                "or": [
+                  {
+                    "npc_has_species": "ROBOT"
+                  },
+                  {
+                    "npc_has_species": "ROBOT_FLYING"
+                  },
+                  {
+                    "npc_has_species": "NETHER_EMANATION"
+                  },
+                  {
+                    "npc_has_species": "HALLUCINATION"
+                  },
+                  "npc_is_underwater"
+                ]
+              }
+            },
+            "distance": 7,
+            "descriptions": [
+              {
+                "id": "infrared_creature",
+                "symbol": "?",
+                "color": "c_yellow",
+                "text": "Ты чуешь здесь чей-то запах."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_FERRET",
+    "name": "Хорёк-фурри",
+    "description": "Ты антропоморфный хорёк: гибкое тело, круглые ушки и пушистый хвост. Ловкость +2, любые движения на 10% быстрее. Но ты маленький и вечно голодный: здоровье -15%, унести можешь на 20% меньше, еды нужно на 25% больше.",
+    "mixed_effect": true,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "DEXTERITY",
+            "add": 2
+          },
+          {
+            "value": "MOVE_COST",
+            "multiply": -0.1
+          },
+          {
+            "value": "MAX_HP",
+            "multiply": -0.15
+          },
+          {
+            "value": "CARRY_WEIGHT",
+            "multiply": -0.2
+          },
+          {
+            "value": "METABOLISM",
+            "multiply": 0.25
+          }
+        ]
+      }
+    ],
+    "visibility": 10
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_FERRET_SENSES",
+    "name": "Хорьковый нюх",
+    "description": "Ты чуешь живых и мёртвых за 9 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "condition": {
+          "not": {
+            "or": [
+              {
+                "u_has_effect": "smoke",
+                "bodypart": "mouth"
+              },
+              "u_is_underwater"
+            ]
+          }
+        },
+        "special_vision": [
+          {
+            "condition": {
+              "not": {
+                "or": [
+                  {
+                    "npc_has_species": "ROBOT"
+                  },
+                  {
+                    "npc_has_species": "ROBOT_FLYING"
+                  },
+                  {
+                    "npc_has_species": "NETHER_EMANATION"
+                  },
+                  {
+                    "npc_has_species": "HALLUCINATION"
+                  },
+                  "npc_is_underwater"
+                ]
+              }
+            },
+            "distance": 9,
+            "descriptions": [
+              {
+                "id": "infrared_creature",
+                "symbol": "?",
+                "color": "c_yellow",
+                "text": "Ты чуешь здесь чей-то запах."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_SHARK",
+    "name": "Акула-фурри",
+    "description": "Ты антропоморфная акула: плотная кожа, плавник на голове и жабры на шее. Сила +2, здоровье +10%, плаваешь вдвое быстрее и дышишь под водой. Но на суше тебе тяжелее: движения на 5% медленнее, еды нужно на 20% больше, и люди тебя побаиваются.",
+    "mixed_effect": true,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "flags": [
+      "GILLS"
+    ],
+    "social_modifiers": {
+      "persuade": -10,
+      "intimidate": 15
+    },
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "STRENGTH",
+            "add": 2
+          },
+          {
+            "value": "MAX_HP",
+            "multiply": 0.1
+          },
+          {
+            "value": "MOVECOST_SWIM_MOD",
+            "multiply": -0.5
+          },
+          {
+            "value": "MOVE_COST",
+            "multiply": 0.05
+          },
+          {
+            "value": "METABOLISM",
+            "multiply": 0.2
+          }
+        ]
+      }
+    ],
+    "visibility": 10
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_SHARK_SENSES",
+    "name": "Чутьё акулы",
+    "description": "Ты чувствуешь слабые токи живых и мёртвых тел за 8 клеток, даже за стеной. Работает и под водой, и в дыму. Роботов так не почуять.",
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "condition": "ALWAYS",
+        "special_vision": [
+          {
+            "condition": {
+              "not": {
+                "or": [
+                  {
+                    "npc_has_species": "ROBOT"
+                  },
+                  {
+                    "npc_has_species": "ROBOT_FLYING"
+                  },
+                  {
+                    "npc_has_species": "NETHER_EMANATION"
+                  },
+                  {
+                    "npc_has_species": "HALLUCINATION"
+                  }
+                ]
+              }
+            },
+            "distance": 8,
+            "descriptions": [
+              {
+                "id": "infrared_creature",
+                "symbol": "?",
+                "color": "c_yellow",
+                "text": "Ты чувствуешь здесь чьё-то тело."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_DRAGON",
+    "name": "Дракон-фурри",
+    "description": "Ты антропоморфный дракон: чешуя, рога, хвост и маленькие крылья, летать на них нельзя. Сила +2, восприятие +1, огонь и жар жгут тебя вдвое слабее. Но такое тело дорого обходится: еды нужно на 50% больше, ловкость -1.",
+    "mixed_effect": true,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "social_modifiers": {
+      "intimidate": 15
+    },
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "STRENGTH",
+            "add": 2
+          },
+          {
+            "value": "PERCEPTION",
+            "add": 1
+          },
+          {
+            "value": "DEXTERITY",
+            "add": -1
+          },
+          {
+            "value": "METABOLISM",
+            "multiply": 0.5
+          }
+        ],
+        "incoming_damage_mod": [
+          {
+            "type": "heat",
+            "multiply": -0.5
+          }
+        ]
+      }
+    ],
+    "visibility": 10
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_DRAGON_SENSES",
+    "name": "Драконье чутьё",
+    "description": "Ты чуешь живых и мёртвых за 9 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "condition": {
+          "not": {
+            "or": [
+              {
+                "u_has_effect": "smoke",
+                "bodypart": "mouth"
+              },
+              "u_is_underwater"
+            ]
+          }
+        },
+        "special_vision": [
+          {
+            "condition": {
+              "not": {
+                "or": [
+                  {
+                    "npc_has_species": "ROBOT"
+                  },
+                  {
+                    "npc_has_species": "ROBOT_FLYING"
+                  },
+                  {
+                    "npc_has_species": "NETHER_EMANATION"
+                  },
+                  {
+                    "npc_has_species": "HALLUCINATION"
+                  },
+                  "npc_is_underwater"
+                ]
+              }
+            },
+            "distance": 9,
+            "descriptions": [
+              {
+                "id": "infrared_creature",
+                "symbol": "?",
+                "color": "c_yellow",
+                "text": "Ты чуешь здесь чей-то запах."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_BAT",
+    "name": "Летучая мышь-фурри",
+    "description": "Ты антропоморфная летучая мышь: огромные уши и кожистые крылья за спиной, летать на них нельзя. Ловкость +1, восприятие +1, слух втрое острее. Но кости у тебя тонкие: сила -2, здоровье -15%.",
+    "mixed_effect": true,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "DEXTERITY",
+            "add": 1
+          },
+          {
+            "value": "PERCEPTION",
+            "add": 1
+          },
+          {
+            "value": "HEARING_MULT",
+            "multiply": 2
+          },
+          {
+            "value": "STRENGTH",
+            "add": -2
+          },
+          {
+            "value": "MAX_HP",
+            "multiply": -0.15
+          }
+        ]
+      }
+    ],
+    "visibility": 10
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_BAT_SENSES",
+    "name": "Эхолокация",
+    "description": "Ты слышишь эхо от живых и мёртвых за 12 клеток, даже за стеной. Роботов так не различить. Под водой и если ты оглох, не работает.",
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "condition": {
+          "not": {
+            "or": [
+              "u_is_underwater",
+              {
+                "u_has_effect": "deaf"
+              }
+            ]
+          }
+        },
+        "special_vision": [
+          {
+            "condition": {
+              "not": {
+                "or": [
+                  {
+                    "npc_has_species": "ROBOT"
+                  },
+                  {
+                    "npc_has_species": "ROBOT_FLYING"
+                  },
+                  {
+                    "npc_has_species": "NETHER_EMANATION"
+                  },
+                  {
+                    "npc_has_species": "HALLUCINATION"
+                  },
+                  "npc_is_underwater"
+                ]
+              }
+            },
+            "distance": 12,
+            "descriptions": [
+              {
+                "id": "infrared_creature",
+                "symbol": "?",
+                "color": "c_yellow",
+                "text": "Эхо говорит, что здесь кто-то есть."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_HYENA",
+    "name": "Гиена-фурри",
+    "description": "Ты антропоморфная гиена: короткая жёсткая грива и недобрый смешок. Сила +2, запас сил +15%, боль чувствуешь на 20% слабее. Но еды нужно на 30% больше, а людей ты скорее пугаешь, чем располагаешь.",
+    "mixed_effect": true,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "social_modifiers": {
+      "persuade": -10,
+      "intimidate": 10
+    },
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "STRENGTH",
+            "add": 2
+          },
+          {
+            "value": "MAX_STAMINA",
+            "multiply": 0.15
+          },
+          {
+            "value": "PAIN",
+            "multiply": -0.2
+          },
+          {
+            "value": "METABOLISM",
+            "multiply": 0.3
+          }
+        ]
+      }
+    ],
+    "visibility": 10
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_HYENA_SENSES",
+    "name": "Нюх гиены",
+    "description": "Ты чуешь живых и мёртвых за 11 клеток, даже за стеной. Роботы не пахнут. В дыму и под водой нюх не работает.",
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false,
+    "enchantments": [
+      {
+        "condition": {
+          "not": {
+            "or": [
+              {
+                "u_has_effect": "smoke",
+                "bodypart": "mouth"
+              },
+              "u_is_underwater"
+            ]
+          }
+        },
+        "special_vision": [
+          {
+            "condition": {
+              "not": {
+                "or": [
+                  {
+                    "npc_has_species": "ROBOT"
+                  },
+                  {
+                    "npc_has_species": "ROBOT_FLYING"
+                  },
+                  {
+                    "npc_has_species": "NETHER_EMANATION"
+                  },
+                  {
+                    "npc_has_species": "HALLUCINATION"
+                  },
+                  "npc_is_underwater"
+                ]
+              }
+            },
+            "distance": 11,
+            "descriptions": [
+              {
+                "id": "infrared_creature",
+                "symbol": "?",
+                "color": "c_yellow",
+                "text": "Ты чуешь здесь чей-то запах."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "overlay_order",
+    "overlay_ordering": [
+      {
+        "id": [
+          "FURRY_WOLF",
+          "FURRY_FOX",
+          "FURRY_CAT",
+          "FURRY_RABBIT",
+          "FURRY_BEAR",
+          "FURRY_RACCOON",
+          "FURRY_LIZARD",
+          "FURRY_DEER",
+          "FURRY_FERRET",
+          "FURRY_SHARK",
+          "FURRY_DRAGON",
+          "FURRY_BAT",
+          "FURRY_HYENA"
+        ],
+        "order": 1560
+      },
+      {
+        "id": [
+          "FURRY_WOLF_SENSES",
+          "FURRY_FOX_SENSES",
+          "FURRY_CAT_SENSES",
+          "FURRY_RABBIT_SENSES",
+          "FURRY_BEAR_SENSES",
+          "FURRY_RACCOON_SENSES",
+          "FURRY_LIZARD_SENSES",
+          "FURRY_DEER_SENSES",
+          "FURRY_FERRET_SENSES",
+          "FURRY_SHARK_SENSES",
+          "FURRY_DRAGON_SENSES",
+          "FURRY_BAT_SENSES",
+          "FURRY_HYENA_SENSES"
+        ],
+        "order": 10500
+      },
+      {
+        "id": [
+          "FURRY_COAT_WOLF_BLACK",
+          "FURRY_COAT_WOLF_WHITE",
+          "FURRY_COAT_WOLF_BROWN",
+          "FURRY_COAT_FOX_ARCTIC",
+          "FURRY_COAT_FOX_SILVER",
+          "FURRY_COAT_FOX_SAND",
+          "FURRY_COAT_CAT_ORANGE",
+          "FURRY_COAT_CAT_BLACK",
+          "FURRY_COAT_CAT_SIAMESE",
+          "FURRY_COAT_RABBIT_BROWN",
+          "FURRY_COAT_RABBIT_GREY",
+          "FURRY_COAT_RABBIT_BLACK",
+          "FURRY_COAT_BEAR_PANDA",
+          "FURRY_COAT_BEAR_POLAR",
+          "FURRY_COAT_BEAR_BLACK",
+          "FURRY_COAT_RACCOON_RED",
+          "FURRY_COAT_RACCOON_WHITE",
+          "FURRY_COAT_LIZARD_BLUE",
+          "FURRY_COAT_LIZARD_RED",
+          "FURRY_COAT_LIZARD_SAND",
+          "FURRY_COAT_DEER_WHITE",
+          "FURRY_COAT_DEER_DARK",
+          "FURRY_COAT_FERRET_WHITE",
+          "FURRY_COAT_FERRET_SABLE",
+          "FURRY_COAT_SHARK_TIGER",
+          "FURRY_COAT_SHARK_DARK",
+          "FURRY_COAT_DRAGON_BLACK",
+          "FURRY_COAT_DRAGON_GOLD",
+          "FURRY_COAT_DRAGON_ICE",
+          "FURRY_COAT_BAT_WHITE",
+          "FURRY_COAT_BAT_BLACK",
+          "FURRY_COAT_HYENA_STRIPED",
+          "FURRY_COAT_HYENA_DARK"
+        ],
+        "order": 1570
+      },
+      {
+        "id": [
+          "FURRY_COAT_WOLF_BLACK_TOP",
+          "FURRY_COAT_WOLF_WHITE_TOP",
+          "FURRY_COAT_WOLF_BROWN_TOP",
+          "FURRY_COAT_FOX_ARCTIC_TOP",
+          "FURRY_COAT_FOX_SILVER_TOP",
+          "FURRY_COAT_FOX_SAND_TOP",
+          "FURRY_COAT_CAT_ORANGE_TOP",
+          "FURRY_COAT_CAT_BLACK_TOP",
+          "FURRY_COAT_CAT_SIAMESE_TOP",
+          "FURRY_COAT_RABBIT_BROWN_TOP",
+          "FURRY_COAT_RABBIT_GREY_TOP",
+          "FURRY_COAT_RABBIT_BLACK_TOP",
+          "FURRY_COAT_BEAR_PANDA_TOP",
+          "FURRY_COAT_BEAR_POLAR_TOP",
+          "FURRY_COAT_BEAR_BLACK_TOP",
+          "FURRY_COAT_RACCOON_RED_TOP",
+          "FURRY_COAT_RACCOON_WHITE_TOP",
+          "FURRY_COAT_LIZARD_BLUE_TOP",
+          "FURRY_COAT_LIZARD_RED_TOP",
+          "FURRY_COAT_LIZARD_SAND_TOP",
+          "FURRY_COAT_DEER_WHITE_TOP",
+          "FURRY_COAT_DEER_DARK_TOP",
+          "FURRY_COAT_FERRET_WHITE_TOP",
+          "FURRY_COAT_FERRET_SABLE_TOP",
+          "FURRY_COAT_SHARK_TIGER_TOP",
+          "FURRY_COAT_SHARK_DARK_TOP",
+          "FURRY_COAT_DRAGON_BLACK_TOP",
+          "FURRY_COAT_DRAGON_GOLD_TOP",
+          "FURRY_COAT_DRAGON_ICE_TOP",
+          "FURRY_COAT_BAT_WHITE_TOP",
+          "FURRY_COAT_BAT_BLACK_TOP",
+          "FURRY_COAT_HYENA_STRIPED_TOP",
+          "FURRY_COAT_HYENA_DARK_TOP"
+        ],
+        "order": 10510
+      }
+    ]
+  }
+]

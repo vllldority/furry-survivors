@@ -1,0 +1,422 @@
+[
+  {
+    "type": "ITEM",
+    "id": "furry_collar",
+    "subtypes": [
+      "ARMOR"
+    ],
+    "category": "clothing",
+    "name": {
+      "str_sp": "ошейник с жетоном"
+    },
+    "description": "Прочный кожаный ошейник с круглым жетоном. На жетоне можно выцарапать имя, чтобы тебя точно ни с кем не перепутали.",
+    "weight": "90 g",
+    "volume": "100 ml",
+    "price": "15 USD",
+    "price_postapoc": "1 USD",
+    "material": [
+      "leather"
+    ],
+    "symbol": "-",
+    "color": "red",
+    "flags": [
+      "NO_WEAR_EFFECT"
+    ]
+  },
+  {
+    "type": "ITEM",
+    "id": "furry_bandana",
+    "subtypes": [
+      "ARMOR"
+    ],
+    "category": "clothing",
+    "name": {
+      "str_sp": "бандана с лапками"
+    },
+    "description": "Синяя бандана с белыми отпечатками лап. Носится на шее, рот и нос не закрывает.",
+    "weight": "35 g",
+    "volume": "200 ml",
+    "price": "8 USD",
+    "price_postapoc": "50 cent",
+    "material": [
+      "cotton"
+    ],
+    "symbol": "[",
+    "color": "blue",
+    "flags": [
+      "NO_WEAR_EFFECT"
+    ]
+  },
+  {
+    "type": "ITEM",
+    "id": "furry_tail_guard",
+    "subtypes": [
+      "ARMOR"
+    ],
+    "category": "armor",
+    "name": {
+      "str_sp": "броня для хвоста"
+    },
+    "description": "Кожаный рукав со стальными пластинами. Надевается на хвост, гнётся вместе с ним и спасает его от зубов и дверей. Без хвоста носить не получится.",
+    "weight": "650 g",
+    "volume": "1500 ml",
+    "price": "60 USD",
+    "price_postapoc": "8 USD",
+    "material": [
+      "leather",
+      "steel"
+    ],
+    "symbol": "[",
+    "looks_like": "armguard_hard",
+    "color": "brown",
+    "warmth": 10,
+    "flags": [
+      "OUTER",
+      "STURDY"
+    ],
+    "armor": [
+      {
+        "covers": [
+          "tail"
+        ],
+        "coverage": 95,
+        "encumbrance": 6,
+        "material": [
+          {
+            "type": "leather",
+            "covered_by_mat": 100,
+            "thickness": 2.0
+          },
+          {
+            "type": "steel",
+            "covered_by_mat": 80,
+            "thickness": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "ITEM",
+    "id": "furry_brush",
+    "subtypes": [
+      "TOOL"
+    ],
+    "category": "tools",
+    "name": {
+      "str_sp": "щётка для шерсти"
+    },
+    "description": "Удобная щётка с мягкой ручкой. Вычёсывает шерсть, а чешую и кожу полирует до блеска. Ухоженным фурри и жить веселее.",
+    "weight": "120 g",
+    "volume": "350 ml",
+    "longest_side": "20 cm",
+    "price": "9 USD",
+    "price_postapoc": "1 USD",
+    "material": [
+      "wood",
+      "leather"
+    ],
+    "symbol": "/",
+    "looks_like": "hairbrush",
+    "color": "brown",
+    "use_action": {
+      "type": "effect_on_conditions",
+      "description": "Привести шёрстку в порядок (10 минут, раз в 6 часов).",
+      "menu_text": "Расчесаться",
+      "effect_on_conditions": [
+        "EOC_FURRY_BRUSH"
+      ]
+    }
+  },
+  {
+    "type": "morale_type",
+    "id": "morale_furry_groomed",
+    "text": "Ухоженная шёрстка"
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_BRUSH",
+    "condition": {
+      "u_has_any_trait": [
+        "FURRY_WOLF",
+        "FURRY_FOX",
+        "FURRY_CAT",
+        "FURRY_RABBIT",
+        "FURRY_BEAR",
+        "FURRY_RACCOON",
+        "FURRY_LIZARD",
+        "FURRY_DEER",
+        "FURRY_FERRET",
+        "FURRY_SHARK",
+        "FURRY_DRAGON",
+        "FURRY_BAT",
+        "FURRY_HYENA"
+      ]
+    },
+    "effect": [
+      {
+        "run_eocs": {
+          "id": "EOC_FURRY_BRUSH_DO",
+          "condition": {
+            "math": [
+              "u_furry_brush_ready <= time('now')"
+            ]
+          },
+          "effect": [
+            {
+              "turn_cost": "10 minutes"
+            },
+            {
+              "math": [
+                "u_furry_brush_ready = time('now') + time('6 h')"
+              ]
+            },
+            {
+              "u_add_morale": "morale_furry_groomed",
+              "bonus": 12,
+              "max_bonus": 12,
+              "duration": "6 hours",
+              "decay_start": "3 hours"
+            },
+            {
+              "u_message": "Ты приводишь себя в порядок от ушей до хвоста. Совсем другое дело!",
+              "type": "good"
+            }
+          ],
+          "false_effect": [
+            {
+              "u_message": "Ты и так отлично выглядишь. Попробуй позже."
+            }
+          ]
+        }
+      }
+    ],
+    "false_effect": [
+      {
+        "u_message": "Щётка сделана для шерсти и чешуи, а у тебя нет ни того, ни другого."
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "furry_collar",
+    "activity_level": "LIGHT_EXERCISE",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_OTHER",
+    "skill_used": "tailor",
+    "difficulty": 1,
+    "time": "30 m",
+    "autolearn": true,
+    "using": [
+      [
+        "sewing_standard",
+        4
+      ]
+    ],
+    "proficiencies": [
+      {
+        "proficiency": "prof_leatherworking_basic"
+      }
+    ],
+    "components": [
+      [
+        [
+          "leather",
+          1
+        ]
+      ],
+      [
+        [
+          "scrap",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "furry_bandana",
+    "activity_level": "NO_EXERCISE",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_OTHER",
+    "skill_used": "tailor",
+    "time": "30 m",
+    "autolearn": true,
+    "using": [
+      [
+        "tailoring_cotton_patchwork_simple",
+        1
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "furry_tail_guard",
+    "activity_level": "LIGHT_EXERCISE",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_OTHER",
+    "skill_used": "tailor",
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "difficulty": 3,
+    "time": "3 h",
+    "autolearn": true,
+    "using": [
+      [
+        "tailoring_leather_small",
+        5
+      ]
+    ],
+    "proficiencies": [
+      {
+        "proficiency": "prof_leatherworking_basic"
+      }
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      }
+    ],
+    "components": [
+      [
+        [
+          "scrap",
+          8
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "furry_brush",
+    "activity_level": "LIGHT_EXERCISE",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
+    "skill_used": "fabrication",
+    "difficulty": 1,
+    "time": "40 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ],
+    "components": [
+      [
+        [
+          "splinter",
+          2
+        ]
+      ],
+      [
+        [
+          "leather",
+          1
+        ],
+        [
+          "fur",
+          1
+        ]
+      ],
+      [
+        [
+          "cordage",
+          1,
+          "LIST"
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "petstore_misc",
+    "copy-from": "petstore_misc",
+    "extend": {
+      "items": [
+        {
+          "item": "furry_collar",
+          "prob": 20
+        },
+        {
+          "item": "furry_bandana",
+          "prob": 15
+        },
+        {
+          "item": "furry_brush",
+          "prob": 20
+        },
+        {
+          "item": "furry_tail_guard",
+          "prob": 4
+        }
+      ]
+    }
+  },
+  {
+    "type": "item_group",
+    "id": "petstore_shelves",
+    "copy-from": "petstore_shelves",
+    "extend": {
+      "items": [
+        {
+          "item": "furry_collar",
+          "prob": 12
+        },
+        {
+          "item": "furry_bandana",
+          "prob": 10
+        },
+        {
+          "item": "furry_brush",
+          "prob": 12
+        }
+      ]
+    }
+  },
+  {
+    "type": "item_group",
+    "id": "commercial_pet_accessories",
+    "copy-from": "commercial_pet_accessories",
+    "subtype": "distribution",
+    "extend": {
+      "entries": [
+        {
+          "item": "furry_collar",
+          "prob": 1
+        },
+        {
+          "item": "furry_bandana",
+          "prob": 1
+        },
+        {
+          "item": "furry_brush",
+          "prob": 1
+        }
+      ]
+    }
+  },
+  {
+    "type": "item_group",
+    "id": "animalshelter_utility",
+    "copy-from": "animalshelter_utility",
+    "subtype": "distribution",
+    "extend": {
+      "entries": [
+        {
+          "item": "furry_collar",
+          "prob": 12
+        },
+        {
+          "item": "furry_brush",
+          "prob": 12
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,1184 @@
+[
+  {
+    "type": "profession",
+    "id": "furry_prof_wolf_hunter",
+    "name": "Волк-охотник",
+    "description": "Ты охотишься с луком и знаешь каждую тропу в округе. Теперь дичь иногда охотится в ответ. С собой лук, стрелы, охотничий нож и тёплая куртка.",
+    "points": -10,
+    "npc_background": "BG_survival_story_RURAL",
+    "chargen_allow_npc": false,
+    "flags": [
+      "SCEN_ONLY"
+    ],
+    "skills": [
+      {
+        "level": 4,
+        "name": "archery"
+      },
+      {
+        "level": 2,
+        "name": "gun"
+      },
+      {
+        "level": 4,
+        "name": "survival"
+      },
+      {
+        "level": 2,
+        "name": "stabbing"
+      }
+    ],
+    "proficiencies": [
+      "prof_bow_basic",
+      "prof_knives_familiar",
+      "prof_butchering_basic",
+      "prof_skinning_basic",
+      "prof_wp_ungulate"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "socks"
+          },
+          {
+            "item": "boots_hiking"
+          },
+          {
+            "item": "pants_cargo"
+          },
+          {
+            "item": "jacket_flannel"
+          },
+          {
+            "item": "furry_bandana"
+          },
+          {
+            "item": "compbow_low",
+            "custom-flags": [
+              "no_auto_equip"
+            ]
+          },
+          {
+            "item": "backpack"
+          },
+          {
+            "item": "quiver",
+            "contents-group": "quiver_bow_hunter"
+          },
+          {
+            "item": "sheath",
+            "contents-item": "knife_hunting"
+          },
+          {
+            "group": "charged_matches"
+          },
+          {
+            "group": "starter_wallet_full"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "boxer_shorts"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "sports_bra"
+          },
+          {
+            "item": "boy_shorts"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "furry_prof_fox_thief",
+    "name": "Лиса-воровка",
+    "description": "Замки, сейфы, чужие форточки: ты знаешь их все. Полиции больше нет, а привычка осталась. С собой отмычки, ломик и тёмная одежда.",
+    "points": -10,
+    "npc_background": "BG_survival_story_CRIMINAL",
+    "chargen_allow_npc": false,
+    "flags": [
+      "SCEN_ONLY"
+    ],
+    "skills": [
+      {
+        "level": 5,
+        "name": "traps"
+      },
+      {
+        "level": 3,
+        "name": "dodge"
+      },
+      {
+        "level": 2,
+        "name": "speech"
+      }
+    ],
+    "proficiencies": [
+      "prof_lockpicking",
+      "prof_safecracking"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "socks"
+          },
+          {
+            "item": "sneakers"
+          },
+          {
+            "item": "pants",
+            "variant": "pants_black"
+          },
+          {
+            "item": "hoodie"
+          },
+          {
+            "item": "gloves_light"
+          },
+          {
+            "item": "furry_collar"
+          },
+          {
+            "item": "swag_bag"
+          },
+          {
+            "item": "crowbar"
+          },
+          {
+            "item": "picklocks"
+          },
+          {
+            "item": "stethoscope"
+          },
+          {
+            "group": "charged_flashlight"
+          },
+          {
+            "group": "starter_wallet_full"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "boxer_shorts"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "sports_bra"
+          },
+          {
+            "item": "boy_shorts"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "furry_prof_cat_ninja",
+    "name": "Кот-ниндзя",
+    "description": "Ты всегда приземляешься на лапы и много лет учился махать мечом. Соседи смеялись. Соседи теперь зомби. С собой катана и костюм ниндзя.",
+    "points": -10,
+    "npc_background": "BG_survival_story_SPORTS",
+    "chargen_allow_npc": false,
+    "flags": [
+      "SCEN_ONLY"
+    ],
+    "skills": [
+      {
+        "level": 3,
+        "name": "melee"
+      },
+      {
+        "level": 4,
+        "name": "cutting"
+      },
+      {
+        "level": 4,
+        "name": "dodge"
+      },
+      {
+        "level": 2,
+        "name": "throw"
+      }
+    ],
+    "proficiencies": [
+      "prof_long_swords_familiar"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "jacket_ninja"
+          },
+          {
+            "item": "trousers_ninja"
+          },
+          {
+            "item": "tabi_dress"
+          },
+          {
+            "item": "gloves_wraps"
+          },
+          {
+            "item": "hood_ninja"
+          },
+          {
+            "item": "furry_collar"
+          },
+          {
+            "item": "ch_katana",
+            "container-item": "scabbard"
+          },
+          {
+            "group": "starter_wallet_full"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "boxer_shorts"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "sports_bra"
+          },
+          {
+            "item": "boy_shorts"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "furry_prof_rabbit_courier",
+    "name": "Кролик-курьер",
+    "description": "Доставка за полчаса или бесплатно, даже если за тобой гонится весь город. С собой сумка, перекус и кроссовки, которые уже много видели.",
+    "points": -10,
+    "npc_background": "BG_survival_story_WORKER_COMMERCIAL",
+    "chargen_allow_npc": false,
+    "flags": [
+      "SCEN_ONLY"
+    ],
+    "skills": [
+      {
+        "level": 4,
+        "name": "dodge"
+      },
+      {
+        "level": 4,
+        "name": "swimming"
+      },
+      {
+        "level": 2,
+        "name": "driving"
+      }
+    ],
+    "proficiencies": [
+      "prof_parkour"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "socks"
+          },
+          {
+            "item": "sneakers"
+          },
+          {
+            "item": "shorts"
+          },
+          {
+            "item": "tshirt"
+          },
+          {
+            "item": "furry_bandana"
+          },
+          {
+            "item": "mbag"
+          },
+          {
+            "item": "carrot"
+          },
+          {
+            "item": "carrot"
+          },
+          {
+            "item": "carrot"
+          },
+          {
+            "item": "pockknife"
+          },
+          {
+            "item": "wristwatch"
+          },
+          {
+            "group": "charged_smart_phone"
+          },
+          {
+            "group": "starter_wallet_full"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "boxer_shorts"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "sports_bra"
+          },
+          {
+            "item": "boy_shorts"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "furry_prof_bear_ranger",
+    "name": "Медведь-лесник",
+    "description": "Лес был твоей работой, теперь это твой дом. С собой топор, тёплая одежда, спальник и банка мёда на чёрный день.",
+    "points": -10,
+    "npc_background": "BG_survival_story_RURAL",
+    "chargen_allow_npc": false,
+    "flags": [
+      "SCEN_ONLY"
+    ],
+    "skills": [
+      {
+        "level": 4,
+        "name": "survival"
+      },
+      {
+        "level": 3,
+        "name": "cutting"
+      },
+      {
+        "level": 2,
+        "name": "melee"
+      },
+      {
+        "level": 2,
+        "name": "fabrication"
+      }
+    ],
+    "proficiencies": [
+      "prof_great_axes_familiar",
+      "prof_carving"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "socks"
+          },
+          {
+            "item": "boots_hiking"
+          },
+          {
+            "item": "jeans"
+          },
+          {
+            "item": "jacket_flannel"
+          },
+          {
+            "item": "furry_bandana"
+          },
+          {
+            "item": "duffelbag"
+          },
+          {
+            "item": "sleeping_bag",
+            "custom-flags": [
+              "no_auto_equip"
+            ]
+          },
+          {
+            "item": "ax",
+            "custom-flags": [
+              "auto_wield"
+            ]
+          },
+          {
+            "item": "honey_bottled"
+          },
+          {
+            "group": "charged_matches"
+          },
+          {
+            "group": "starter_wallet_full"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "boxer_shorts"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "sports_bra"
+          },
+          {
+            "item": "boy_shorts"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "furry_prof_raccoon_scavenger",
+    "name": "Енот-мусорщик",
+    "description": "Одни видят мусор, а ты видишь запчасти, ужин и новую шапку. С собой инструменты, изолента и всё, что нашлось в баке на прошлой неделе.",
+    "points": -10,
+    "npc_background": "BG_survival_story_ECCENTRIC",
+    "chargen_allow_npc": false,
+    "flags": [
+      "SCEN_ONLY"
+    ],
+    "skills": [
+      {
+        "level": 4,
+        "name": "fabrication"
+      },
+      {
+        "level": 3,
+        "name": "mechanics"
+      },
+      {
+        "level": 2,
+        "name": "electronics"
+      },
+      {
+        "level": 1,
+        "name": "cooking"
+      }
+    ],
+    "proficiencies": [
+      "prof_scav_cooking",
+      "prof_metalworking"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "socks"
+          },
+          {
+            "item": "boots"
+          },
+          {
+            "item": "jeans"
+          },
+          {
+            "item": "hoodie"
+          },
+          {
+            "item": "gloves_light"
+          },
+          {
+            "item": "furry_collar"
+          },
+          {
+            "item": "duffelbag"
+          },
+          {
+            "item": "screwdriver"
+          },
+          {
+            "item": "hammer"
+          },
+          {
+            "item": "wrench"
+          },
+          {
+            "group": "duct_tape_roll"
+          },
+          {
+            "group": "can_o_beans"
+          },
+          {
+            "group": "charged_flashlight"
+          },
+          {
+            "group": "starter_wallet_full"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "boxer_shorts"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "sports_bra"
+          },
+          {
+            "item": "boy_shorts"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "furry_prof_lizard_tracker",
+    "name": "Ящер-следопыт",
+    "description": "Болота, пески, жаркие пустоши: ты водил туристов туда, куда сами они не дошли бы. С собой копьё, сапоги и тёплая одежда, потому что мёрзнуть тебе нельзя.",
+    "points": -10,
+    "npc_background": "BG_survival_story_RURAL",
+    "chargen_allow_npc": false,
+    "flags": [
+      "SCEN_ONLY"
+    ],
+    "skills": [
+      {
+        "level": 4,
+        "name": "survival"
+      },
+      {
+        "level": 3,
+        "name": "stabbing"
+      },
+      {
+        "level": 2,
+        "name": "melee"
+      },
+      {
+        "level": 3,
+        "name": "swimming"
+      }
+    ],
+    "proficiencies": [
+      "prof_spears_familiar",
+      "prof_spotting"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "socks_wool"
+          },
+          {
+            "item": "boots_hiking"
+          },
+          {
+            "item": "pants_cargo"
+          },
+          {
+            "item": "jacket_flannel"
+          },
+          {
+            "item": "knit_scarf"
+          },
+          {
+            "item": "furry_bandana"
+          },
+          {
+            "item": "backpack"
+          },
+          {
+            "item": "spear_wood",
+            "custom-flags": [
+              "auto_wield"
+            ]
+          },
+          {
+            "item": "canteen"
+          },
+          {
+            "group": "charged_matches"
+          },
+          {
+            "group": "starter_wallet_full"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "boxer_shorts"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "sports_bra"
+          },
+          {
+            "item": "boy_shorts"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "furry_prof_deer_herbalist",
+    "name": "Олень-травник",
+    "description": "Ты знаешь, какая трава лечит, а какая только кажется вкусной. С собой корзинка, бинты, травяной чай и тёплый шарф.",
+    "points": -10,
+    "npc_background": "BG_survival_story_RURAL",
+    "chargen_allow_npc": false,
+    "flags": [
+      "SCEN_ONLY"
+    ],
+    "skills": [
+      {
+        "level": 5,
+        "name": "survival"
+      },
+      {
+        "level": 4,
+        "name": "firstaid"
+      },
+      {
+        "level": 3,
+        "name": "cooking"
+      }
+    ],
+    "proficiencies": [
+      "prof_wound_care",
+      "prof_food_prep"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "socks"
+          },
+          {
+            "item": "boots_hiking"
+          },
+          {
+            "item": "jeans"
+          },
+          {
+            "item": "tshirt"
+          },
+          {
+            "item": "knit_scarf"
+          },
+          {
+            "item": "furry_collar"
+          },
+          {
+            "item": "folding_basket"
+          },
+          {
+            "item": "knife_folding"
+          },
+          {
+            "item": "bandages"
+          },
+          {
+            "item": "bandages"
+          },
+          {
+            "item": "herbal_tea"
+          },
+          {
+            "group": "charged_matches"
+          },
+          {
+            "group": "starter_wallet_full"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "boxer_shorts"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "sports_bra"
+          },
+          {
+            "item": "boy_shorts"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "furry_prof_ferret_smuggler",
+    "name": "Хорёк-контрабандист",
+    "description": "Ты доставал людям то, чего нет в магазинах, и пролезал там, где не пролезет никто. С собой товар на обмен и нож на всякий случай.",
+    "points": -10,
+    "npc_background": "BG_survival_story_CRIMINAL",
+    "chargen_allow_npc": false,
+    "flags": [
+      "SCEN_ONLY"
+    ],
+    "skills": [
+      {
+        "level": 5,
+        "name": "speech"
+      },
+      {
+        "level": 3,
+        "name": "dodge"
+      },
+      {
+        "level": 2,
+        "name": "stabbing"
+      },
+      {
+        "level": 2,
+        "name": "driving"
+      }
+    ],
+    "proficiencies": [
+      "prof_knives_familiar"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "socks"
+          },
+          {
+            "item": "sneakers"
+          },
+          {
+            "item": "jeans"
+          },
+          {
+            "item": "jacket_leather"
+          },
+          {
+            "item": "furry_bandana"
+          },
+          {
+            "item": "duffelbag"
+          },
+          {
+            "item": "cigar"
+          },
+          {
+            "item": "whiskey"
+          },
+          {
+            "item": "rum"
+          },
+          {
+            "item": "knife_folding"
+          },
+          {
+            "item": "picklocks"
+          },
+          {
+            "group": "charged_smart_phone"
+          },
+          {
+            "group": "starter_wallet_full"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "boxer_shorts"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "sports_bra"
+          },
+          {
+            "item": "boy_shorts"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "furry_prof_shark_rescuer",
+    "name": "Акула-спасатель",
+    "description": "Ты вытаскивал людей из воды, хотя от тебя они уплывали быстрее, чем от шторма. С собой гидрокостюм, нож и аптечка.",
+    "points": -10,
+    "npc_background": "BG_survival_story_WORKER_PUBLIC",
+    "chargen_allow_npc": false,
+    "flags": [
+      "SCEN_ONLY"
+    ],
+    "skills": [
+      {
+        "level": 6,
+        "name": "swimming"
+      },
+      {
+        "level": 4,
+        "name": "firstaid"
+      },
+      {
+        "level": 2,
+        "name": "stabbing"
+      }
+    ],
+    "proficiencies": [
+      "prof_wound_care"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "wetsuit"
+          },
+          {
+            "item": "wetsuit_booties"
+          },
+          {
+            "item": "furry_collar"
+          },
+          {
+            "item": "diving_watch"
+          },
+          {
+            "item": "diveknife"
+          },
+          {
+            "item": "whistle"
+          },
+          {
+            "item": "dive_bag"
+          },
+          {
+            "group": "full_1st_aid"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "boxer_shorts"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "sports_bra"
+          },
+          {
+            "item": "boy_shorts"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "furry_prof_dragon_smith",
+    "name": "Дракон-кузнец",
+    "description": "Огонь тебя почти не жжёт, а металл слушается. С собой молот, клещи, фартук и привычка складывать блестящее в кучку.",
+    "points": -10,
+    "npc_background": "BG_survival_story_WORKER_SELFEMP",
+    "chargen_allow_npc": false,
+    "flags": [
+      "SCEN_ONLY"
+    ],
+    "skills": [
+      {
+        "level": 6,
+        "name": "fabrication"
+      },
+      {
+        "level": 3,
+        "name": "bashing"
+      },
+      {
+        "level": 2,
+        "name": "melee"
+      }
+    ],
+    "proficiencies": [
+      "prof_metalworking",
+      "prof_blacksmithing"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "socks"
+          },
+          {
+            "item": "boots"
+          },
+          {
+            "item": "jeans"
+          },
+          {
+            "item": "tank_top"
+          },
+          {
+            "item": "apron_leather"
+          },
+          {
+            "item": "furry_collar"
+          },
+          {
+            "item": "backpack"
+          },
+          {
+            "item": "hammer"
+          },
+          {
+            "item": "tongs"
+          },
+          {
+            "group": "charged_matches"
+          },
+          {
+            "group": "starter_wallet_full"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "boxer_shorts"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "sports_bra"
+          },
+          {
+            "item": "boy_shorts"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "furry_prof_bat_watchman",
+    "name": "Летучая мышь-сторож",
+    "description": "Ночные смены достались тебе не случайно. Ты слышишь, как на другом этаже упала скрепка. С собой дубинка, рация и тёмные очки для дневных прогулок.",
+    "points": -10,
+    "npc_background": "BG_survival_story_WORKER_COMMERCIAL",
+    "chargen_allow_npc": false,
+    "flags": [
+      "SCEN_ONLY"
+    ],
+    "skills": [
+      {
+        "level": 3,
+        "name": "bashing"
+      },
+      {
+        "level": 3,
+        "name": "melee"
+      },
+      {
+        "level": 2,
+        "name": "electronics"
+      },
+      {
+        "level": 2,
+        "name": "dodge"
+      }
+    ],
+    "proficiencies": [
+      "prof_batons_familiar"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "socks"
+          },
+          {
+            "item": "boots"
+          },
+          {
+            "item": "pants",
+            "variant": "pants_black"
+          },
+          {
+            "item": "longshirt"
+          },
+          {
+            "item": "sunglasses"
+          },
+          {
+            "item": "furry_collar"
+          },
+          {
+            "item": "backpack"
+          },
+          {
+            "item": "baton",
+            "custom-flags": [
+              "auto_wield"
+            ]
+          },
+          {
+            "group": "charged_flashlight"
+          },
+          {
+            "group": "charged_two_way_radio"
+          },
+          {
+            "group": "starter_wallet_full"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "boxer_shorts"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "sports_bra"
+          },
+          {
+            "item": "boy_shorts"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "profession",
+    "id": "furry_prof_hyena_raider",
+    "name": "Гиена-мародёр",
+    "description": "Кто успел, тот и съел, а ты успеваешь всегда. С собой бита, кожаная куртка, ломик и отличное настроение.",
+    "points": -10,
+    "npc_background": "BG_survival_story_CRIMINAL",
+    "chargen_allow_npc": false,
+    "flags": [
+      "SCEN_ONLY"
+    ],
+    "skills": [
+      {
+        "level": 4,
+        "name": "bashing"
+      },
+      {
+        "level": 3,
+        "name": "melee"
+      },
+      {
+        "level": 2,
+        "name": "unarmed"
+      },
+      {
+        "level": 1,
+        "name": "speech"
+      }
+    ],
+    "proficiencies": [
+      "prof_maces_familiar"
+    ],
+    "items": {
+      "both": {
+        "entries": [
+          {
+            "item": "socks"
+          },
+          {
+            "item": "boots"
+          },
+          {
+            "item": "jeans"
+          },
+          {
+            "item": "tank_top"
+          },
+          {
+            "item": "jacket_leather"
+          },
+          {
+            "item": "furry_bandana"
+          },
+          {
+            "item": "duffelbag"
+          },
+          {
+            "item": "crowbar"
+          },
+          {
+            "item": "bat_metal",
+            "custom-flags": [
+              "auto_wield"
+            ]
+          },
+          {
+            "item": "jerky"
+          },
+          {
+            "group": "starter_wallet_full"
+          }
+        ]
+      },
+      "male": {
+        "entries": [
+          {
+            "item": "boxer_shorts"
+          }
+        ]
+      },
+      "female": {
+        "entries": [
+          {
+            "item": "sports_bra"
+          },
+          {
+            "item": "boy_shorts"
+          }
+        ]
+      }
+    }
+  }
+]

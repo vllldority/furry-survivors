@@ -1,0 +1,596 @@
+[
+  {
+    "type": "mod_tileset",
+    "compatibility": [
+      "Chibi_Ultica",
+      "Larwick Overmap"
+    ],
+    "tiles-new": [
+      {
+        "file": "furry_chibi.png",
+        "sprite_width": 32,
+        "sprite_height": 48,
+        "sprite_offset_x": 0,
+        "sprite_offset_y": -16,
+        "tiles": [
+          {
+            "id": "overlay_male_mutation_FURRY_WOLF",
+            "fg": 0
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_WOLF",
+            "fg": 1
+          },
+          {
+            "id": "overlay_mutation_FURRY_WOLF_SENSES",
+            "fg": 2
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_FOX",
+            "fg": 3
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_FOX",
+            "fg": 4
+          },
+          {
+            "id": "overlay_mutation_FURRY_FOX_SENSES",
+            "fg": 5
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_CAT",
+            "fg": 6
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_CAT",
+            "fg": 7
+          },
+          {
+            "id": "overlay_mutation_FURRY_CAT_SENSES",
+            "fg": 8
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_RABBIT",
+            "fg": 9
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_RABBIT",
+            "fg": 10
+          },
+          {
+            "id": "overlay_mutation_FURRY_RABBIT_SENSES",
+            "fg": 11
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_BEAR",
+            "fg": 12
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_BEAR",
+            "fg": 13
+          },
+          {
+            "id": "overlay_mutation_FURRY_BEAR_SENSES",
+            "fg": 14
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_RACCOON",
+            "fg": 15
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_RACCOON",
+            "fg": 16
+          },
+          {
+            "id": "overlay_mutation_FURRY_RACCOON_SENSES",
+            "fg": 17
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_LIZARD",
+            "fg": 18
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_LIZARD",
+            "fg": 19
+          },
+          {
+            "id": "overlay_mutation_FURRY_LIZARD_SENSES",
+            "fg": 20
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_DEER",
+            "fg": 21
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_DEER",
+            "fg": 22
+          },
+          {
+            "id": "overlay_mutation_FURRY_DEER_SENSES",
+            "fg": 23
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_FERRET",
+            "fg": 24
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_FERRET",
+            "fg": 25
+          },
+          {
+            "id": "overlay_mutation_FURRY_FERRET_SENSES",
+            "fg": 26
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_SHARK",
+            "fg": 27
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_SHARK",
+            "fg": 28
+          },
+          {
+            "id": "overlay_mutation_FURRY_SHARK_SENSES",
+            "fg": 29
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_DRAGON",
+            "fg": 30
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_DRAGON",
+            "fg": 31
+          },
+          {
+            "id": "overlay_mutation_FURRY_DRAGON_SENSES",
+            "fg": 32
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_BAT",
+            "fg": 33
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_BAT",
+            "fg": 34
+          },
+          {
+            "id": "overlay_mutation_FURRY_BAT_SENSES",
+            "fg": 35
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_HYENA",
+            "fg": 36
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_HYENA",
+            "fg": 37
+          },
+          {
+            "id": "overlay_mutation_FURRY_HYENA_SENSES",
+            "fg": 38
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_WOLF_BLACK",
+            "fg": 39
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_WOLF_BLACK",
+            "fg": 40
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_WOLF_BLACK_TOP",
+            "fg": 41
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_WOLF_WHITE",
+            "fg": 42
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_WOLF_WHITE",
+            "fg": 43
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_WOLF_WHITE_TOP",
+            "fg": 44
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_WOLF_BROWN",
+            "fg": 45
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_WOLF_BROWN",
+            "fg": 46
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_WOLF_BROWN_TOP",
+            "fg": 47
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_FOX_ARCTIC",
+            "fg": 48
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_FOX_ARCTIC",
+            "fg": 49
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_FOX_ARCTIC_TOP",
+            "fg": 50
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_FOX_SILVER",
+            "fg": 51
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_FOX_SILVER",
+            "fg": 52
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_FOX_SILVER_TOP",
+            "fg": 53
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_FOX_SAND",
+            "fg": 54
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_FOX_SAND",
+            "fg": 55
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_FOX_SAND_TOP",
+            "fg": 56
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_CAT_ORANGE",
+            "fg": 57
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_CAT_ORANGE",
+            "fg": 58
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_CAT_ORANGE_TOP",
+            "fg": 59
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_CAT_BLACK",
+            "fg": 60
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_CAT_BLACK",
+            "fg": 61
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_CAT_BLACK_TOP",
+            "fg": 62
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_CAT_SIAMESE",
+            "fg": 63
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_CAT_SIAMESE",
+            "fg": 64
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_CAT_SIAMESE_TOP",
+            "fg": 65
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_RABBIT_BROWN",
+            "fg": 66
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_RABBIT_BROWN",
+            "fg": 67
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_RABBIT_BROWN_TOP",
+            "fg": 68
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_RABBIT_GREY",
+            "fg": 69
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_RABBIT_GREY",
+            "fg": 70
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_RABBIT_GREY_TOP",
+            "fg": 71
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_RABBIT_BLACK",
+            "fg": 72
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_RABBIT_BLACK",
+            "fg": 73
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_RABBIT_BLACK_TOP",
+            "fg": 74
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_BEAR_PANDA",
+            "fg": 75
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_BEAR_PANDA",
+            "fg": 76
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_BEAR_PANDA_TOP",
+            "fg": 77
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_BEAR_POLAR",
+            "fg": 78
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_BEAR_POLAR",
+            "fg": 79
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_BEAR_POLAR_TOP",
+            "fg": 80
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_BEAR_BLACK",
+            "fg": 81
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_BEAR_BLACK",
+            "fg": 82
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_BEAR_BLACK_TOP",
+            "fg": 83
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_RACCOON_RED",
+            "fg": 84
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_RACCOON_RED",
+            "fg": 85
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_RACCOON_RED_TOP",
+            "fg": 86
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_RACCOON_WHITE",
+            "fg": 87
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_RACCOON_WHITE",
+            "fg": 88
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_RACCOON_WHITE_TOP",
+            "fg": 89
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_LIZARD_BLUE",
+            "fg": 90
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_LIZARD_BLUE",
+            "fg": 91
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_LIZARD_BLUE_TOP",
+            "fg": 92
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_LIZARD_RED",
+            "fg": 93
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_LIZARD_RED",
+            "fg": 94
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_LIZARD_RED_TOP",
+            "fg": 95
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_LIZARD_SAND",
+            "fg": 96
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_LIZARD_SAND",
+            "fg": 97
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_LIZARD_SAND_TOP",
+            "fg": 98
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_DEER_WHITE",
+            "fg": 99
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_DEER_WHITE",
+            "fg": 100
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_DEER_WHITE_TOP",
+            "fg": 101
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_DEER_DARK",
+            "fg": 102
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_DEER_DARK",
+            "fg": 103
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_DEER_DARK_TOP",
+            "fg": 104
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_FERRET_WHITE",
+            "fg": 105
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_FERRET_WHITE",
+            "fg": 106
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_FERRET_WHITE_TOP",
+            "fg": 107
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_FERRET_SABLE",
+            "fg": 108
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_FERRET_SABLE",
+            "fg": 109
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_FERRET_SABLE_TOP",
+            "fg": 110
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_SHARK_TIGER",
+            "fg": 111
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_SHARK_TIGER",
+            "fg": 112
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_SHARK_TIGER_TOP",
+            "fg": 113
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_SHARK_DARK",
+            "fg": 114
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_SHARK_DARK",
+            "fg": 115
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_SHARK_DARK_TOP",
+            "fg": 116
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_DRAGON_BLACK",
+            "fg": 117
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_DRAGON_BLACK",
+            "fg": 118
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_DRAGON_BLACK_TOP",
+            "fg": 119
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_DRAGON_GOLD",
+            "fg": 120
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_DRAGON_GOLD",
+            "fg": 121
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_DRAGON_GOLD_TOP",
+            "fg": 122
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_DRAGON_ICE",
+            "fg": 123
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_DRAGON_ICE",
+            "fg": 124
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_DRAGON_ICE_TOP",
+            "fg": 125
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_BAT_WHITE",
+            "fg": 126
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_BAT_WHITE",
+            "fg": 127
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_BAT_WHITE_TOP",
+            "fg": 128
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_BAT_BLACK",
+            "fg": 129
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_BAT_BLACK",
+            "fg": 130
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_BAT_BLACK_TOP",
+            "fg": 131
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_HYENA_STRIPED",
+            "fg": 132
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_HYENA_STRIPED",
+            "fg": 133
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_HYENA_STRIPED_TOP",
+            "fg": 134
+          },
+          {
+            "id": "overlay_male_mutation_FURRY_COAT_HYENA_DARK",
+            "fg": 135
+          },
+          {
+            "id": "overlay_female_mutation_FURRY_COAT_HYENA_DARK",
+            "fg": 136
+          },
+          {
+            "id": "overlay_mutation_FURRY_COAT_HYENA_DARK_TOP",
+            "fg": 137
+          },
+          {
+            "id": "furry_collar",
+            "fg": 138
+          },
+          {
+            "id": "furry_bandana",
+            "fg": 139
+          },
+          {
+            "id": "furry_tail_guard",
+            "fg": 140
+          },
+          {
+            "id": "furry_brush",
+            "fg": 141
+          },
+          {
+            "id": "overlay_worn_furry_collar",
+            "fg": 142
+          },
+          {
+            "id": "overlay_worn_furry_bandana",
+            "fg": 143
+          }
+        ]
+      }
+    ]
+  }
+]

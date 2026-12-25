@@ -1,0 +1,3525 @@
+[
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_WOLF_BLACK",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_WOLF_BLACK_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_WOLF_BLACK"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_WOLF_WHITE",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_WOLF_WHITE_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_WOLF_WHITE"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_WOLF_BROWN",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_WOLF_BROWN_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_WOLF_BROWN"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_COATS_WOLF",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_WOLF_BLACK",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_WOLF_WHITE",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_WOLF_BROWN",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_SPECIES_WOLF",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_WOLF"
+      },
+      {
+        "trait": "FURRY_WOLF_SENSES"
+      },
+      {
+        "trait": "LUPINE_FUR"
+      },
+      {
+        "trait": "LUPINE_EARS"
+      },
+      {
+        "trait": "TAIL_FLUFFY"
+      },
+      {
+        "trait": "SNOUT"
+      },
+      {
+        "trait": "FANGS"
+      },
+      {
+        "trait": "NIGHTVISION"
+      },
+      {
+        "trait": "SMELLY"
+      },
+      {
+        "trait": "GROWL"
+      },
+      {
+        "group": "FURRY_COATS_WOLF",
+        "prob": 60
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_FOX_ARCTIC",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_FOX_ARCTIC_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_FOX_ARCTIC"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_FOX_SILVER",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_FOX_SILVER_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_FOX_SILVER"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_FOX_SAND",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_FOX_SAND_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_FOX_SAND"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_COATS_FOX",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_FOX_ARCTIC",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_FOX_SILVER",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_FOX_SAND",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_SPECIES_FOX",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_FOX"
+      },
+      {
+        "trait": "FURRY_FOX_SENSES"
+      },
+      {
+        "trait": "FELINE_FUR"
+      },
+      {
+        "trait": "LUPINE_EARS"
+      },
+      {
+        "trait": "TAIL_FLUFFY"
+      },
+      {
+        "trait": "SNOUT"
+      },
+      {
+        "trait": "FANGS"
+      },
+      {
+        "trait": "NIGHTVISION"
+      },
+      {
+        "trait": "LIGHTSTEP"
+      },
+      {
+        "trait": "SMELLY"
+      },
+      {
+        "group": "FURRY_COATS_FOX",
+        "prob": 60
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_CAT_ORANGE",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_CAT_ORANGE_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_CAT_ORANGE"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_CAT_BLACK",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_CAT_BLACK_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_CAT_BLACK"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_CAT_SIAMESE",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_CAT_SIAMESE_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_CAT_SIAMESE"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_COATS_CAT",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_CAT_ORANGE",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_CAT_BLACK",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_CAT_SIAMESE",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_SPECIES_CAT",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_CAT"
+      },
+      {
+        "trait": "FURRY_CAT_SENSES"
+      },
+      {
+        "trait": "FELINE_FUR"
+      },
+      {
+        "trait": "FELINE_EARS"
+      },
+      {
+        "trait": "TAIL_LONG"
+      },
+      {
+        "trait": "SNOUT"
+      },
+      {
+        "trait": "FEL_EYE"
+      },
+      {
+        "trait": "FEL_NV"
+      },
+      {
+        "trait": "CLAWS_RETRACT"
+      },
+      {
+        "trait": "LIGHTSTEP"
+      },
+      {
+        "trait": "SLEEPY"
+      },
+      {
+        "trait": "HATES_WATER"
+      },
+      {
+        "group": "FURRY_COATS_CAT",
+        "prob": 60
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_RABBIT_BROWN",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_RABBIT_BROWN_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_RABBIT_BROWN"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_RABBIT_GREY",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_RABBIT_GREY_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_RABBIT_GREY"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_RABBIT_BLACK",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_RABBIT_BLACK_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_RABBIT_BLACK"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_COATS_RABBIT",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_RABBIT_BROWN",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_RABBIT_GREY",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_RABBIT_BLACK",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_SPECIES_RABBIT",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_RABBIT"
+      },
+      {
+        "trait": "FURRY_RABBIT_SENSES"
+      },
+      {
+        "trait": "RABBIT_FUR"
+      },
+      {
+        "trait": "RABBIT_EARS"
+      },
+      {
+        "trait": "TAIL_RABBIT"
+      },
+      {
+        "trait": "RABBIT_NOSE"
+      },
+      {
+        "trait": "FLEET"
+      },
+      {
+        "trait": "LIGHTSTEP"
+      },
+      {
+        "trait": "VEGETARIAN"
+      },
+      {
+        "group": "FURRY_COATS_RABBIT",
+        "prob": 60
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_BEAR_PANDA",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_BEAR_PANDA_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_BEAR_PANDA"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_BEAR_POLAR",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_BEAR_POLAR_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_BEAR_POLAR"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_BEAR_BLACK",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_BEAR_BLACK_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_BEAR_BLACK"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_COATS_BEAR",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_BEAR_PANDA",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_BEAR_POLAR",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_BEAR_BLACK",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_SPECIES_BEAR",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_BEAR"
+      },
+      {
+        "trait": "FURRY_BEAR_SENSES"
+      },
+      {
+        "trait": "URSINE_FUR"
+      },
+      {
+        "trait": "URSINE_EARS"
+      },
+      {
+        "trait": "SNOUT"
+      },
+      {
+        "trait": "FANGS"
+      },
+      {
+        "trait": "CLAWS"
+      },
+      {
+        "trait": "SMELLY"
+      },
+      {
+        "group": "FURRY_COATS_BEAR",
+        "prob": 60
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_RACCOON_RED",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_RACCOON_RED_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_RACCOON_RED"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_RACCOON_WHITE",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_RACCOON_WHITE_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_RACCOON_WHITE"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_COATS_RACCOON",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_RACCOON_RED",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_RACCOON_WHITE",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_SPECIES_RACCOON",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_RACCOON"
+      },
+      {
+        "trait": "FURRY_RACCOON_SENSES"
+      },
+      {
+        "trait": "FUR"
+      },
+      {
+        "trait": "URSINE_EARS"
+      },
+      {
+        "trait": "TAIL_FLUFFY"
+      },
+      {
+        "trait": "SNOUT"
+      },
+      {
+        "trait": "NIGHTVISION"
+      },
+      {
+        "trait": "STRONGSTOMACH"
+      },
+      {
+        "trait": "SLEEPY"
+      },
+      {
+        "trait": "SMELLY"
+      },
+      {
+        "group": "FURRY_COATS_RACCOON",
+        "prob": 60
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_LIZARD_BLUE",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_LIZARD_BLUE_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_LIZARD_BLUE"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_LIZARD_RED",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_LIZARD_RED_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_LIZARD_RED"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_LIZARD_SAND",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_LIZARD_SAND_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_LIZARD_SAND"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_COATS_LIZARD",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_LIZARD_BLUE",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_LIZARD_RED",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_LIZARD_SAND",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_SPECIES_LIZARD",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_LIZARD"
+      },
+      {
+        "trait": "FURRY_LIZARD_SENSES"
+      },
+      {
+        "trait": "SCALES"
+      },
+      {
+        "trait": "TAIL_THICK"
+      },
+      {
+        "trait": "SNOUT"
+      },
+      {
+        "trait": "FANGS"
+      },
+      {
+        "trait": "LIZ_EYE"
+      },
+      {
+        "trait": "COLDBLOOD"
+      },
+      {
+        "trait": "FASTHEALER"
+      },
+      {
+        "group": "FURRY_COATS_LIZARD",
+        "prob": 60
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_DEER_WHITE",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_DEER_WHITE_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_DEER_WHITE"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_DEER_DARK",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_DEER_DARK_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_DEER_DARK"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_COATS_DEER",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_DEER_WHITE",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_DEER_DARK",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_SPECIES_DEER",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_DEER"
+      },
+      {
+        "trait": "FURRY_DEER_SENSES"
+      },
+      {
+        "trait": "FUR"
+      },
+      {
+        "trait": "SNOUT"
+      },
+      {
+        "trait": "FLEET"
+      },
+      {
+        "trait": "LIGHTSTEP"
+      },
+      {
+        "trait": "VEGETARIAN"
+      },
+      {
+        "group": "FURRY_COATS_DEER",
+        "prob": 60
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_FERRET_WHITE",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_FERRET_WHITE_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_FERRET_WHITE"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_FERRET_SABLE",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_FERRET_SABLE_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_FERRET_SABLE"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_COATS_FERRET",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_FERRET_WHITE",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_FERRET_SABLE",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_SPECIES_FERRET",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_FERRET"
+      },
+      {
+        "trait": "FURRY_FERRET_SENSES"
+      },
+      {
+        "trait": "FUR"
+      },
+      {
+        "trait": "TAIL_FLUFFY"
+      },
+      {
+        "trait": "SNOUT"
+      },
+      {
+        "trait": "FANGS"
+      },
+      {
+        "trait": "NIGHTVISION"
+      },
+      {
+        "trait": "LIGHTSTEP"
+      },
+      {
+        "trait": "SLEEPY"
+      },
+      {
+        "trait": "SMELLY"
+      },
+      {
+        "group": "FURRY_COATS_FERRET",
+        "prob": 60
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_SHARK_TIGER",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_SHARK_TIGER_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_SHARK_TIGER"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_SHARK_DARK",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_SHARK_DARK_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_SHARK_DARK"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_COATS_SHARK",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_SHARK_TIGER",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_SHARK_DARK",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_SPECIES_SHARK",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_SHARK"
+      },
+      {
+        "trait": "FURRY_SHARK_SENSES"
+      },
+      {
+        "trait": "THICKSKIN"
+      },
+      {
+        "trait": "TAIL_FIN"
+      },
+      {
+        "trait": "SNOUT"
+      },
+      {
+        "trait": "FANGS"
+      },
+      {
+        "group": "FURRY_COATS_SHARK",
+        "prob": 60
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_DRAGON_BLACK",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_DRAGON_BLACK_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_DRAGON_BLACK"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_DRAGON_GOLD",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_DRAGON_GOLD_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_DRAGON_GOLD"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_DRAGON_ICE",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_DRAGON_ICE_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_DRAGON_ICE"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_COATS_DRAGON",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_DRAGON_BLACK",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_DRAGON_GOLD",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_DRAGON_ICE",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_SPECIES_DRAGON",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_DRAGON"
+      },
+      {
+        "trait": "FURRY_DRAGON_SENSES"
+      },
+      {
+        "trait": "SCALES"
+      },
+      {
+        "trait": "TAIL_THICK"
+      },
+      {
+        "trait": "SNOUT"
+      },
+      {
+        "trait": "FANGS"
+      },
+      {
+        "trait": "CLAWS"
+      },
+      {
+        "trait": "NIGHTVISION"
+      },
+      {
+        "group": "FURRY_COATS_DRAGON",
+        "prob": 60
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_BAT_WHITE",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_BAT_WHITE_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_BAT_WHITE"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_BAT_BLACK",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_BAT_BLACK_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_BAT_BLACK"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_COATS_BAT",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_BAT_WHITE",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_BAT_BLACK",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_SPECIES_BAT",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_BAT"
+      },
+      {
+        "trait": "FURRY_BAT_SENSES"
+      },
+      {
+        "trait": "FUR"
+      },
+      {
+        "trait": "SNOUT"
+      },
+      {
+        "trait": "FANGS"
+      },
+      {
+        "trait": "NIGHTVISION"
+      },
+      {
+        "trait": "LIGHT_BONES"
+      },
+      {
+        "trait": "TROGLO"
+      },
+      {
+        "group": "FURRY_COATS_BAT",
+        "prob": 60
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_HYENA_STRIPED",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_HYENA_STRIPED_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_HYENA_STRIPED"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_GROUP_FURRY_COAT_HYENA_DARK",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_COAT_HYENA_DARK_TOP"
+      },
+      {
+        "trait": "FURRY_COAT_HYENA_DARK"
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_COATS_HYENA",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_HYENA_STRIPED",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_GROUP_FURRY_COAT_HYENA_DARK",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_SPECIES_HYENA",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_HYENA"
+      },
+      {
+        "trait": "FURRY_HYENA_SENSES"
+      },
+      {
+        "trait": "FUR"
+      },
+      {
+        "trait": "TAIL_FLUFFY"
+      },
+      {
+        "trait": "SNOUT"
+      },
+      {
+        "trait": "FANGS"
+      },
+      {
+        "trait": "NIGHTVISION"
+      },
+      {
+        "trait": "STRONGSTOMACH"
+      },
+      {
+        "trait": "GROWL"
+      },
+      {
+        "trait": "SMELLY"
+      },
+      {
+        "group": "FURRY_COATS_HYENA",
+        "prob": 60
+      }
+    ]
+  },
+  {
+    "type": "trait_group",
+    "id": "FURRY_ANY_SPECIES",
+    "subtype": "distribution",
+    "traits": [
+      {
+        "group": "FURRY_SPECIES_WOLF",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_SPECIES_FOX",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_SPECIES_CAT",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_SPECIES_RABBIT",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_SPECIES_BEAR",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_SPECIES_RACCOON",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_SPECIES_LIZARD",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_SPECIES_DEER",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_SPECIES_FERRET",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_SPECIES_SHARK",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_SPECIES_DRAGON",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_SPECIES_BAT",
+        "prob": 10
+      },
+      {
+        "group": "FURRY_SPECIES_HYENA",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "npc_class",
+    "id": "NC_FURRY_WANDERER",
+    "name": {
+      "str": "Фурри-скиталец"
+    },
+    "job_description": "Иду куда нос ведёт.",
+    "common": true,
+    "common_spawn_weight": 3.0,
+    "traits": [
+      {
+        "group": "BG_survival_story_EVACUEE"
+      },
+      {
+        "group": "Appearance_demographics"
+      },
+      {
+        "group": "FURRY_ANY_SPECIES"
+      }
+    ],
+    "skills": [
+      {
+        "skill": "ALL",
+        "level": {
+          "sum": [
+            {
+              "dice": [
+                3,
+                2
+              ]
+            },
+            {
+              "constant": -3
+            }
+          ]
+        }
+      },
+      {
+        "skill": "dodge",
+        "bonus": {
+          "rng": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "skill": "survival",
+        "bonus": {
+          "rng": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "skill": "melee",
+        "bonus": {
+          "rng": [
+            1,
+            3
+          ]
+        }
+      }
+    ],
+    "bonus_altruism": {
+      "rng": [
+        0,
+        3
+      ]
+    }
+  },
+  {
+    "type": "npc_class",
+    "id": "NC_FURRY_HUNTER",
+    "name": {
+      "str": "Фурри-охотник"
+    },
+    "job_description": "Выслеживаю дичь. Нюх не подводит.",
+    "common": true,
+    "common_spawn_weight": 2.0,
+    "traits": [
+      {
+        "group": "BG_survival_story_RURAL"
+      },
+      {
+        "group": "Appearance_demographics"
+      },
+      {
+        "group": "FURRY_ANY_SPECIES"
+      }
+    ],
+    "skills": [
+      {
+        "skill": "ALL",
+        "level": {
+          "sum": [
+            {
+              "dice": [
+                3,
+                2
+              ]
+            },
+            {
+              "constant": -3
+            }
+          ]
+        }
+      },
+      {
+        "skill": "gun",
+        "bonus": {
+          "rng": [
+            2,
+            4
+          ]
+        }
+      },
+      {
+        "skill": "rifle",
+        "bonus": {
+          "rng": [
+            1,
+            4
+          ]
+        }
+      },
+      {
+        "skill": "archery",
+        "bonus": {
+          "rng": [
+            2,
+            5
+          ]
+        }
+      },
+      {
+        "skill": "survival",
+        "bonus": {
+          "rng": [
+            2,
+            5
+          ]
+        }
+      }
+    ],
+    "bonus_per": {
+      "rng": [
+        0,
+        2
+      ]
+    },
+    "shopkeeper_item_group": "NC_HUNTER_misc"
+  },
+  {
+    "type": "npc_class",
+    "id": "NC_FURRY_TRADER",
+    "name": {
+      "str": "Фурри-торговец"
+    },
+    "job_description": "Меняю всякое. Заходи, посмотри.",
+    "common": true,
+    "common_spawn_weight": 2.0,
+    "traits": [
+      {
+        "group": "BG_survival_story_STUCK_IN_TOWN"
+      },
+      {
+        "group": "Appearance_demographics"
+      },
+      {
+        "group": "FURRY_ANY_SPECIES"
+      }
+    ],
+    "skills": [
+      {
+        "skill": "ALL",
+        "level": {
+          "sum": [
+            {
+              "dice": [
+                3,
+                2
+              ]
+            },
+            {
+              "constant": -3
+            }
+          ]
+        }
+      },
+      {
+        "skill": "speech",
+        "bonus": {
+          "rng": [
+            3,
+            6
+          ]
+        }
+      },
+      {
+        "skill": "dodge",
+        "bonus": {
+          "rng": [
+            1,
+            2
+          ]
+        }
+      }
+    ],
+    "bonus_altruism": {
+      "rng": [
+        0,
+        3
+      ]
+    },
+    "shopkeeper_item_group": "FURRY_TRADER_goods"
+  },
+  {
+    "type": "npc_class",
+    "id": "NC_FURRY_MEDIC",
+    "name": {
+      "str": "Фурри-медик"
+    },
+    "job_description": "Лечу лапы, хвосты и всё остальное.",
+    "common": true,
+    "common_spawn_weight": 1.5,
+    "traits": [
+      {
+        "group": "BG_survival_story_MEDICAL"
+      },
+      {
+        "group": "Appearance_demographics"
+      },
+      {
+        "group": "FURRY_ANY_SPECIES"
+      }
+    ],
+    "skills": [
+      {
+        "skill": "ALL",
+        "level": {
+          "sum": [
+            {
+              "dice": [
+                3,
+                2
+              ]
+            },
+            {
+              "constant": -3
+            }
+          ]
+        }
+      },
+      {
+        "skill": "firstaid",
+        "bonus": {
+          "rng": [
+            3,
+            7
+          ]
+        }
+      },
+      {
+        "skill": "chemistry",
+        "bonus": {
+          "rng": [
+            1,
+            3
+          ]
+        }
+      }
+    ],
+    "bonus_int": {
+      "rng": [
+        1,
+        3
+      ]
+    },
+    "bonus_altruism": {
+      "rng": [
+        1,
+        4
+      ]
+    }
+  },
+  {
+    "type": "item_group",
+    "id": "FURRY_TRADER_goods",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "group": "NC_SCAVENGER_misc",
+        "prob": 60
+      },
+      {
+        "item": "furry_collar",
+        "prob": 15
+      },
+      {
+        "item": "furry_bandana",
+        "prob": 15
+      },
+      {
+        "item": "furry_brush",
+        "prob": 15
+      },
+      {
+        "item": "furry_tail_guard",
+        "prob": 10
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "NC_FURRY_WANDERER_extra",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "furry_collar",
+        "prob": 40
+      },
+      {
+        "item": "furry_bandana",
+        "prob": 40
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "NC_FURRY_HUNTER_extra",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "furry_collar",
+        "prob": 40
+      },
+      {
+        "item": "furry_bandana",
+        "prob": 40
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "NC_FURRY_TRADER_extra",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "furry_collar",
+        "prob": 40
+      },
+      {
+        "item": "furry_bandana",
+        "prob": 40
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "NC_FURRY_MEDIC_extra",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "furry_collar",
+        "prob": 40
+      },
+      {
+        "item": "furry_bandana",
+        "prob": 40
+      }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": [
+      "TALK_FRIEND",
+      "TALK_STRANGER_NEUTRAL",
+      "TALK_STRANGER_FRIENDLY"
+    ],
+    "responses": [
+      {
+        "text": "О, ты тоже фурри! Расскажи о себе.",
+        "topic": "TALK_FURRY_ABOUT",
+        "condition": {
+          "and": [
+            {
+              "npc_has_any_trait": [
+                "FURRY_WOLF",
+                "FURRY_FOX",
+                "FURRY_CAT",
+                "FURRY_RABBIT",
+                "FURRY_BEAR",
+                "FURRY_RACCOON",
+                "FURRY_LIZARD",
+                "FURRY_DEER",
+                "FURRY_FERRET",
+                "FURRY_SHARK",
+                "FURRY_DRAGON",
+                "FURRY_BAT",
+                "FURRY_HYENA"
+              ]
+            },
+            {
+              "u_has_any_trait": [
+                "FURRY_WOLF",
+                "FURRY_FOX",
+                "FURRY_CAT",
+                "FURRY_RABBIT",
+                "FURRY_BEAR",
+                "FURRY_RACCOON",
+                "FURRY_LIZARD",
+                "FURRY_DEER",
+                "FURRY_FERRET",
+                "FURRY_SHARK",
+                "FURRY_DRAGON",
+                "FURRY_BAT",
+                "FURRY_HYENA"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "text": "Это что, настоящий мех? И уши настоящие?",
+        "topic": "TALK_FURRY_ABOUT",
+        "condition": {
+          "and": [
+            {
+              "npc_has_any_trait": [
+                "FURRY_WOLF",
+                "FURRY_FOX",
+                "FURRY_CAT",
+                "FURRY_RABBIT",
+                "FURRY_BEAR",
+                "FURRY_RACCOON",
+                "FURRY_LIZARD",
+                "FURRY_DEER",
+                "FURRY_FERRET",
+                "FURRY_SHARK",
+                "FURRY_DRAGON",
+                "FURRY_BAT",
+                "FURRY_HYENA"
+              ]
+            },
+            {
+              "not": {
+                "u_has_any_trait": [
+                  "FURRY_WOLF",
+                  "FURRY_FOX",
+                  "FURRY_CAT",
+                  "FURRY_RABBIT",
+                  "FURRY_BEAR",
+                  "FURRY_RACCOON",
+                  "FURRY_LIZARD",
+                  "FURRY_DEER",
+                  "FURRY_FERRET",
+                  "FURRY_SHARK",
+                  "FURRY_DRAGON",
+                  "FURRY_BAT",
+                  "FURRY_HYENA"
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_FURRY_ABOUT",
+    "dynamic_line": {
+      "npc_has_trait": "FURRY_WOLF",
+      "yes": "Волк, ага. Нет, на луну не вою. Ну, почти.",
+      "no": {
+        "npc_has_trait": "FURRY_FOX",
+        "yes": "Хитрый лис, рыжий бес. Слышу это по пять раз на дню. Привыкнешь.",
+        "no": {
+          "npc_has_trait": "FURRY_CAT",
+          "yes": "Если я молча смотрю в пустой угол, просто отойди от него. Я серьёзно.",
+          "no": {
+            "npc_has_trait": "FURRY_RABBIT",
+            "yes": "Да, уши настоящие. Нет, трогать нельзя. Ладно, один раз.",
+            "no": {
+              "npc_has_trait": "FURRY_BEAR",
+              "yes": "Обычно в это время года я сплю. А тут такое.",
+              "no": {
+                "npc_has_trait": "FURRY_RACCOON",
+                "yes": "Ты даже не представляешь, что люди выбрасывали. Целые тостеры!",
+                "no": {
+                  "npc_has_trait": "FURRY_LIZARD",
+                  "yes": "Главное, чтобы было тепло. Зомби я переживу, а вот зиму не уверен, что хочу.",
+                  "no": {
+                    "npc_has_trait": "FURRY_DEER",
+                    "yes": "Я слышу их раньше, чем они меня. Пока этого хватало.",
+                    "no": {
+                      "npc_has_trait": "FURRY_FERRET",
+                      "yes": "Нужно что-нибудь достать? Я пролезу. Спроси потом, не сейчас. Хотя можно и сейчас.",
+                      "no": {
+                        "npc_has_trait": "FURRY_SHARK",
+                        "yes": "Не бойся, я не кусаюсь. Ну, тебя не кусаю.",
+                        "no": {
+                          "npc_has_trait": "FURRY_DRAGON",
+                          "yes": "Нет, сокровищ нет. А если бы были, так я тебе и скажу.",
+                          "no": {
+                            "npc_has_trait": "FURRY_BAT",
+                            "yes": "Говори тише, пожалуйста. Я тебя и из соседнего дома услышу.",
+                            "no": {
+                              "npc_has_trait": "FURRY_HYENA",
+                              "yes": "Что смешного? Да всё! Конец света, а у меня хвост. Хе-хе-хе.",
+                              "no": "Что? Хвост как хвост."
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "responses": [
+      {
+        "text": "А как тебе удалось уцелеть?",
+        "topic": "TALK_FURRY_SURVIVE"
+      },
+      {
+        "text": "Понятно. Давай о другом.",
+        "topic": "TALK_NONE"
+      }
+    ]
+  },
+  {
+    "type": "talk_topic",
+    "id": "TALK_FURRY_SURVIVE",
+    "dynamic_line": [
+      "Чутьё. Я замечаю мертвяков ещё за углом и просто иду в другую сторону.",
+      "Люди сначала шарахались, а потом шарахаться стало некому. Теперь все, кто остался, рады любой живой морде.",
+      "Сижу тихо, хвост поджимаю, по ночам не свечу фонарём. Пока работает."
+    ],
+    "responses": [
+      {
+        "text": "Береги хвост.",
+        "topic": "TALK_NONE"
+      }
+    ]
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_NPC_NEW",
+    "name": "Новый выживший",
+    "description": "Служебная метка мода.",
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "trait_group",
+    "id": "NPC_starting_traits",
+    "subtype": "collection",
+    "traits": [
+      {
+        "trait": "FURRY_NPC_NEW",
+        "prob": 100
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_SETUP",
+    "recurrence": "1 seconds",
+    "global": true,
+    "run_for_npcs": true,
+    "condition": {
+      "and": [
+        "u_is_npc",
+        {
+          "u_has_trait": "FURRY_NPC_NEW"
+        }
+      ]
+    },
+    "effect": [
+      {
+        "u_lose_trait": "FURRY_NPC_NEW"
+      },
+      {
+        "if": {
+          "u_has_class": "NC_NONE"
+        },
+        "then": [
+          {
+            "if": {
+              "u_has_trait": "FURRY_WOLF"
+            },
+            "then": [
+              {
+                "u_lose_trait": "GROWL"
+              },
+              {
+                "u_lose_trait": "SMELLY"
+              },
+              {
+                "u_lose_trait": "NIGHTVISION"
+              },
+              {
+                "u_lose_trait": "FANGS"
+              },
+              {
+                "u_lose_trait": "SNOUT"
+              },
+              {
+                "u_lose_trait": "TAIL_FLUFFY"
+              },
+              {
+                "u_lose_trait": "LUPINE_EARS"
+              },
+              {
+                "u_lose_trait": "LUPINE_FUR"
+              },
+              {
+                "u_lose_trait": "FURRY_WOLF_SENSES"
+              },
+              {
+                "u_lose_trait": "FURRY_WOLF"
+              }
+            ]
+          },
+          {
+            "if": {
+              "u_has_trait": "FURRY_FOX"
+            },
+            "then": [
+              {
+                "u_lose_trait": "SMELLY"
+              },
+              {
+                "u_lose_trait": "LIGHTSTEP"
+              },
+              {
+                "u_lose_trait": "NIGHTVISION"
+              },
+              {
+                "u_lose_trait": "FANGS"
+              },
+              {
+                "u_lose_trait": "SNOUT"
+              },
+              {
+                "u_lose_trait": "TAIL_FLUFFY"
+              },
+              {
+                "u_lose_trait": "LUPINE_EARS"
+              },
+              {
+                "u_lose_trait": "FELINE_FUR"
+              },
+              {
+                "u_lose_trait": "FURRY_FOX_SENSES"
+              },
+              {
+                "u_lose_trait": "FURRY_FOX"
+              }
+            ]
+          },
+          {
+            "if": {
+              "u_has_trait": "FURRY_CAT"
+            },
+            "then": [
+              {
+                "u_lose_trait": "HATES_WATER"
+              },
+              {
+                "u_lose_trait": "SLEEPY"
+              },
+              {
+                "u_lose_trait": "LIGHTSTEP"
+              },
+              {
+                "u_lose_trait": "CLAWS_RETRACT"
+              },
+              {
+                "u_lose_trait": "FEL_NV"
+              },
+              {
+                "u_lose_trait": "FEL_EYE"
+              },
+              {
+                "u_lose_trait": "SNOUT"
+              },
+              {
+                "u_lose_trait": "TAIL_LONG"
+              },
+              {
+                "u_lose_trait": "FELINE_EARS"
+              },
+              {
+                "u_lose_trait": "FELINE_FUR"
+              },
+              {
+                "u_lose_trait": "FURRY_CAT_SENSES"
+              },
+              {
+                "u_lose_trait": "FURRY_CAT"
+              }
+            ]
+          },
+          {
+            "if": {
+              "u_has_trait": "FURRY_RABBIT"
+            },
+            "then": [
+              {
+                "u_lose_trait": "VEGETARIAN"
+              },
+              {
+                "u_lose_trait": "LIGHTSTEP"
+              },
+              {
+                "u_lose_trait": "FLEET"
+              },
+              {
+                "u_lose_trait": "RABBIT_NOSE"
+              },
+              {
+                "u_lose_trait": "TAIL_RABBIT"
+              },
+              {
+                "u_lose_trait": "RABBIT_EARS"
+              },
+              {
+                "u_lose_trait": "RABBIT_FUR"
+              },
+              {
+                "u_lose_trait": "FURRY_RABBIT_SENSES"
+              },
+              {
+                "u_lose_trait": "FURRY_RABBIT"
+              }
+            ]
+          },
+          {
+            "if": {
+              "u_has_trait": "FURRY_BEAR"
+            },
+            "then": [
+              {
+                "u_lose_trait": "SMELLY"
+              },
+              {
+                "u_lose_trait": "CLAWS"
+              },
+              {
+                "u_lose_trait": "FANGS"
+              },
+              {
+                "u_lose_trait": "SNOUT"
+              },
+              {
+                "u_lose_trait": "URSINE_EARS"
+              },
+              {
+                "u_lose_trait": "URSINE_FUR"
+              },
+              {
+                "u_lose_trait": "FURRY_BEAR_SENSES"
+              },
+              {
+                "u_lose_trait": "FURRY_BEAR"
+              }
+            ]
+          },
+          {
+            "if": {
+              "u_has_trait": "FURRY_RACCOON"
+            },
+            "then": [
+              {
+                "u_lose_trait": "SMELLY"
+              },
+              {
+                "u_lose_trait": "SLEEPY"
+              },
+              {
+                "u_lose_trait": "STRONGSTOMACH"
+              },
+              {
+                "u_lose_trait": "NIGHTVISION"
+              },
+              {
+                "u_lose_trait": "SNOUT"
+              },
+              {
+                "u_lose_trait": "TAIL_FLUFFY"
+              },
+              {
+                "u_lose_trait": "URSINE_EARS"
+              },
+              {
+                "u_lose_trait": "FUR"
+              },
+              {
+                "u_lose_trait": "FURRY_RACCOON_SENSES"
+              },
+              {
+                "u_lose_trait": "FURRY_RACCOON"
+              }
+            ]
+          },
+          {
+            "if": {
+              "u_has_trait": "FURRY_LIZARD"
+            },
+            "then": [
+              {
+                "u_lose_trait": "FASTHEALER"
+              },
+              {
+                "u_lose_trait": "COLDBLOOD"
+              },
+              {
+                "u_lose_trait": "LIZ_EYE"
+              },
+              {
+                "u_lose_trait": "FANGS"
+              },
+              {
+                "u_lose_trait": "SNOUT"
+              },
+              {
+                "u_lose_trait": "TAIL_THICK"
+              },
+              {
+                "u_lose_trait": "SCALES"
+              },
+              {
+                "u_lose_trait": "FURRY_LIZARD_SENSES"
+              },
+              {
+                "u_lose_trait": "FURRY_LIZARD"
+              }
+            ]
+          },
+          {
+            "if": {
+              "u_has_trait": "FURRY_DEER"
+            },
+            "then": [
+              {
+                "u_lose_trait": "VEGETARIAN"
+              },
+              {
+                "u_lose_trait": "LIGHTSTEP"
+              },
+              {
+                "u_lose_trait": "FLEET"
+              },
+              {
+                "u_lose_trait": "SNOUT"
+              },
+              {
+                "u_lose_trait": "FUR"
+              },
+              {
+                "u_lose_trait": "FURRY_DEER_SENSES"
+              },
+              {
+                "u_lose_trait": "FURRY_DEER"
+              }
+            ]
+          },
+          {
+            "if": {
+              "u_has_trait": "FURRY_FERRET"
+            },
+            "then": [
+              {
+                "u_lose_trait": "SMELLY"
+              },
+              {
+                "u_lose_trait": "SLEEPY"
+              },
+              {
+                "u_lose_trait": "LIGHTSTEP"
+              },
+              {
+                "u_lose_trait": "NIGHTVISION"
+              },
+              {
+                "u_lose_trait": "FANGS"
+              },
+              {
+                "u_lose_trait": "SNOUT"
+              },
+              {
+                "u_lose_trait": "TAIL_FLUFFY"
+              },
+              {
+                "u_lose_trait": "FUR"
+              },
+              {
+                "u_lose_trait": "FURRY_FERRET_SENSES"
+              },
+              {
+                "u_lose_trait": "FURRY_FERRET"
+              }
+            ]
+          },
+          {
+            "if": {
+              "u_has_trait": "FURRY_SHARK"
+            },
+            "then": [
+              {
+                "u_lose_trait": "FANGS"
+              },
+              {
+                "u_lose_trait": "SNOUT"
+              },
+              {
+                "u_lose_trait": "TAIL_FIN"
+              },
+              {
+                "u_lose_trait": "THICKSKIN"
+              },
+              {
+                "u_lose_trait": "FURRY_SHARK_SENSES"
+              },
+              {
+                "u_lose_trait": "FURRY_SHARK"
+              }
+            ]
+          },
+          {
+            "if": {
+              "u_has_trait": "FURRY_DRAGON"
+            },
+            "then": [
+              {
+                "u_lose_trait": "NIGHTVISION"
+              },
+              {
+                "u_lose_trait": "CLAWS"
+              },
+              {
+                "u_lose_trait": "FANGS"
+              },
+              {
+                "u_lose_trait": "SNOUT"
+              },
+              {
+                "u_lose_trait": "TAIL_THICK"
+              },
+              {
+                "u_lose_trait": "SCALES"
+              },
+              {
+                "u_lose_trait": "FURRY_DRAGON_SENSES"
+              },
+              {
+                "u_lose_trait": "FURRY_DRAGON"
+              }
+            ]
+          },
+          {
+            "if": {
+              "u_has_trait": "FURRY_BAT"
+            },
+            "then": [
+              {
+                "u_lose_trait": "TROGLO"
+              },
+              {
+                "u_lose_trait": "LIGHT_BONES"
+              },
+              {
+                "u_lose_trait": "NIGHTVISION"
+              },
+              {
+                "u_lose_trait": "FANGS"
+              },
+              {
+                "u_lose_trait": "SNOUT"
+              },
+              {
+                "u_lose_trait": "FUR"
+              },
+              {
+                "u_lose_trait": "FURRY_BAT_SENSES"
+              },
+              {
+                "u_lose_trait": "FURRY_BAT"
+              }
+            ]
+          },
+          {
+            "if": {
+              "u_has_trait": "FURRY_HYENA"
+            },
+            "then": [
+              {
+                "u_lose_trait": "SMELLY"
+              },
+              {
+                "u_lose_trait": "GROWL"
+              },
+              {
+                "u_lose_trait": "STRONGSTOMACH"
+              },
+              {
+                "u_lose_trait": "NIGHTVISION"
+              },
+              {
+                "u_lose_trait": "FANGS"
+              },
+              {
+                "u_lose_trait": "SNOUT"
+              },
+              {
+                "u_lose_trait": "TAIL_FLUFFY"
+              },
+              {
+                "u_lose_trait": "FUR"
+              },
+              {
+                "u_lose_trait": "FURRY_HYENA_SENSES"
+              },
+              {
+                "u_lose_trait": "FURRY_HYENA"
+              }
+            ]
+          },
+          {
+            "if": {
+              "x_in_y_chance": {
+                "x": 2,
+                "y": 5
+              }
+            },
+            "then": [
+              {
+                "weighted_list_eocs": [
+                  [
+                    "EOC_FURRY_NPC_WOLF",
+                    1
+                  ],
+                  [
+                    "EOC_FURRY_NPC_FOX",
+                    1
+                  ],
+                  [
+                    "EOC_FURRY_NPC_CAT",
+                    1
+                  ],
+                  [
+                    "EOC_FURRY_NPC_RABBIT",
+                    1
+                  ],
+                  [
+                    "EOC_FURRY_NPC_BEAR",
+                    1
+                  ],
+                  [
+                    "EOC_FURRY_NPC_RACCOON",
+                    1
+                  ],
+                  [
+                    "EOC_FURRY_NPC_LIZARD",
+                    1
+                  ],
+                  [
+                    "EOC_FURRY_NPC_DEER",
+                    1
+                  ],
+                  [
+                    "EOC_FURRY_NPC_FERRET",
+                    1
+                  ],
+                  [
+                    "EOC_FURRY_NPC_SHARK",
+                    1
+                  ],
+                  [
+                    "EOC_FURRY_NPC_DRAGON",
+                    1
+                  ],
+                  [
+                    "EOC_FURRY_NPC_BAT",
+                    1
+                  ],
+                  [
+                    "EOC_FURRY_NPC_HYENA",
+                    1
+                  ]
+                ]
+              },
+              {
+                "weighted_list_eocs": [
+                  [
+                    "EOC_FURRY_NPC_JOB_WANDERER",
+                    3
+                  ],
+                  [
+                    "EOC_FURRY_NPC_JOB_HUNTER",
+                    2
+                  ],
+                  [
+                    "EOC_FURRY_NPC_JOB_TRADER",
+                    2
+                  ],
+                  [
+                    "EOC_FURRY_NPC_JOB_MEDIC",
+                    2
+                  ]
+                ]
+              },
+              {
+                "weighted_list_eocs": [
+                  [
+                    "EOC_FURRY_NPC_COLLAR",
+                    2
+                  ],
+                  [
+                    "EOC_FURRY_NPC_BANDANA",
+                    2
+                  ],
+                  [
+                    "EOC_FURRY_NPC_NOTHING",
+                    1
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_WOLF",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_WOLF"
+      },
+      {
+        "u_add_trait": "FURRY_WOLF_SENSES"
+      },
+      {
+        "u_add_trait": "LUPINE_FUR"
+      },
+      {
+        "u_add_trait": "LUPINE_EARS"
+      },
+      {
+        "u_add_trait": "TAIL_FLUFFY"
+      },
+      {
+        "u_add_trait": "SNOUT"
+      },
+      {
+        "u_add_trait": "FANGS"
+      },
+      {
+        "u_add_trait": "NIGHTVISION"
+      },
+      {
+        "u_add_trait": "SMELLY"
+      },
+      {
+        "u_add_trait": "GROWL"
+      },
+      {
+        "weighted_list_eocs": [
+          [
+            "EOC_FURRY_NPC_NOTHING",
+            2
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_WOLF_BLACK",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_WOLF_WHITE",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_WOLF_BROWN",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_WOLF_BLACK",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_WOLF_BLACK_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_WOLF_BLACK"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_WOLF_WHITE",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_WOLF_WHITE_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_WOLF_WHITE"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_WOLF_BROWN",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_WOLF_BROWN_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_WOLF_BROWN"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_FOX",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_FOX"
+      },
+      {
+        "u_add_trait": "FURRY_FOX_SENSES"
+      },
+      {
+        "u_add_trait": "FELINE_FUR"
+      },
+      {
+        "u_add_trait": "LUPINE_EARS"
+      },
+      {
+        "u_add_trait": "TAIL_FLUFFY"
+      },
+      {
+        "u_add_trait": "SNOUT"
+      },
+      {
+        "u_add_trait": "FANGS"
+      },
+      {
+        "u_add_trait": "NIGHTVISION"
+      },
+      {
+        "u_add_trait": "LIGHTSTEP"
+      },
+      {
+        "u_add_trait": "SMELLY"
+      },
+      {
+        "weighted_list_eocs": [
+          [
+            "EOC_FURRY_NPC_NOTHING",
+            2
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_FOX_ARCTIC",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_FOX_SILVER",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_FOX_SAND",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_FOX_ARCTIC",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_FOX_ARCTIC_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_FOX_ARCTIC"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_FOX_SILVER",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_FOX_SILVER_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_FOX_SILVER"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_FOX_SAND",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_FOX_SAND_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_FOX_SAND"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_CAT",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_CAT"
+      },
+      {
+        "u_add_trait": "FURRY_CAT_SENSES"
+      },
+      {
+        "u_add_trait": "FELINE_FUR"
+      },
+      {
+        "u_add_trait": "FELINE_EARS"
+      },
+      {
+        "u_add_trait": "TAIL_LONG"
+      },
+      {
+        "u_add_trait": "SNOUT"
+      },
+      {
+        "u_add_trait": "FEL_EYE"
+      },
+      {
+        "u_add_trait": "FEL_NV"
+      },
+      {
+        "u_add_trait": "CLAWS_RETRACT"
+      },
+      {
+        "u_add_trait": "LIGHTSTEP"
+      },
+      {
+        "u_add_trait": "SLEEPY"
+      },
+      {
+        "u_add_trait": "HATES_WATER"
+      },
+      {
+        "weighted_list_eocs": [
+          [
+            "EOC_FURRY_NPC_NOTHING",
+            2
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_CAT_ORANGE",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_CAT_BLACK",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_CAT_SIAMESE",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_CAT_ORANGE",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_CAT_ORANGE_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_CAT_ORANGE"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_CAT_BLACK",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_CAT_BLACK_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_CAT_BLACK"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_CAT_SIAMESE",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_CAT_SIAMESE_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_CAT_SIAMESE"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_RABBIT",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_RABBIT"
+      },
+      {
+        "u_add_trait": "FURRY_RABBIT_SENSES"
+      },
+      {
+        "u_add_trait": "RABBIT_FUR"
+      },
+      {
+        "u_add_trait": "RABBIT_EARS"
+      },
+      {
+        "u_add_trait": "TAIL_RABBIT"
+      },
+      {
+        "u_add_trait": "RABBIT_NOSE"
+      },
+      {
+        "u_add_trait": "FLEET"
+      },
+      {
+        "u_add_trait": "LIGHTSTEP"
+      },
+      {
+        "u_add_trait": "VEGETARIAN"
+      },
+      {
+        "weighted_list_eocs": [
+          [
+            "EOC_FURRY_NPC_NOTHING",
+            2
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_RABBIT_BROWN",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_RABBIT_GREY",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_RABBIT_BLACK",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_RABBIT_BROWN",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_RABBIT_BROWN_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_RABBIT_BROWN"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_RABBIT_GREY",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_RABBIT_GREY_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_RABBIT_GREY"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_RABBIT_BLACK",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_RABBIT_BLACK_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_RABBIT_BLACK"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_BEAR",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_BEAR"
+      },
+      {
+        "u_add_trait": "FURRY_BEAR_SENSES"
+      },
+      {
+        "u_add_trait": "URSINE_FUR"
+      },
+      {
+        "u_add_trait": "URSINE_EARS"
+      },
+      {
+        "u_add_trait": "SNOUT"
+      },
+      {
+        "u_add_trait": "FANGS"
+      },
+      {
+        "u_add_trait": "CLAWS"
+      },
+      {
+        "u_add_trait": "SMELLY"
+      },
+      {
+        "weighted_list_eocs": [
+          [
+            "EOC_FURRY_NPC_NOTHING",
+            2
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_BEAR_PANDA",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_BEAR_POLAR",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_BEAR_BLACK",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_BEAR_PANDA",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_BEAR_PANDA_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_BEAR_PANDA"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_BEAR_POLAR",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_BEAR_POLAR_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_BEAR_POLAR"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_BEAR_BLACK",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_BEAR_BLACK_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_BEAR_BLACK"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_RACCOON",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_RACCOON"
+      },
+      {
+        "u_add_trait": "FURRY_RACCOON_SENSES"
+      },
+      {
+        "u_add_trait": "FUR"
+      },
+      {
+        "u_add_trait": "URSINE_EARS"
+      },
+      {
+        "u_add_trait": "TAIL_FLUFFY"
+      },
+      {
+        "u_add_trait": "SNOUT"
+      },
+      {
+        "u_add_trait": "NIGHTVISION"
+      },
+      {
+        "u_add_trait": "STRONGSTOMACH"
+      },
+      {
+        "u_add_trait": "SLEEPY"
+      },
+      {
+        "u_add_trait": "SMELLY"
+      },
+      {
+        "weighted_list_eocs": [
+          [
+            "EOC_FURRY_NPC_NOTHING",
+            2
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_RACCOON_RED",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_RACCOON_WHITE",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_RACCOON_RED",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_RACCOON_RED_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_RACCOON_RED"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_RACCOON_WHITE",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_RACCOON_WHITE_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_RACCOON_WHITE"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_LIZARD",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_LIZARD"
+      },
+      {
+        "u_add_trait": "FURRY_LIZARD_SENSES"
+      },
+      {
+        "u_add_trait": "SCALES"
+      },
+      {
+        "u_add_trait": "TAIL_THICK"
+      },
+      {
+        "u_add_trait": "SNOUT"
+      },
+      {
+        "u_add_trait": "FANGS"
+      },
+      {
+        "u_add_trait": "LIZ_EYE"
+      },
+      {
+        "u_add_trait": "COLDBLOOD"
+      },
+      {
+        "u_add_trait": "FASTHEALER"
+      },
+      {
+        "weighted_list_eocs": [
+          [
+            "EOC_FURRY_NPC_NOTHING",
+            2
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_LIZARD_BLUE",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_LIZARD_RED",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_LIZARD_SAND",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_LIZARD_BLUE",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_LIZARD_BLUE_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_LIZARD_BLUE"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_LIZARD_RED",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_LIZARD_RED_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_LIZARD_RED"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_LIZARD_SAND",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_LIZARD_SAND_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_LIZARD_SAND"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_DEER",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_DEER"
+      },
+      {
+        "u_add_trait": "FURRY_DEER_SENSES"
+      },
+      {
+        "u_add_trait": "FUR"
+      },
+      {
+        "u_add_trait": "SNOUT"
+      },
+      {
+        "u_add_trait": "FLEET"
+      },
+      {
+        "u_add_trait": "LIGHTSTEP"
+      },
+      {
+        "u_add_trait": "VEGETARIAN"
+      },
+      {
+        "weighted_list_eocs": [
+          [
+            "EOC_FURRY_NPC_NOTHING",
+            2
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_DEER_WHITE",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_DEER_DARK",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_DEER_WHITE",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_DEER_WHITE_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_DEER_WHITE"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_DEER_DARK",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_DEER_DARK_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_DEER_DARK"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_FERRET",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_FERRET"
+      },
+      {
+        "u_add_trait": "FURRY_FERRET_SENSES"
+      },
+      {
+        "u_add_trait": "FUR"
+      },
+      {
+        "u_add_trait": "TAIL_FLUFFY"
+      },
+      {
+        "u_add_trait": "SNOUT"
+      },
+      {
+        "u_add_trait": "FANGS"
+      },
+      {
+        "u_add_trait": "NIGHTVISION"
+      },
+      {
+        "u_add_trait": "LIGHTSTEP"
+      },
+      {
+        "u_add_trait": "SLEEPY"
+      },
+      {
+        "u_add_trait": "SMELLY"
+      },
+      {
+        "weighted_list_eocs": [
+          [
+            "EOC_FURRY_NPC_NOTHING",
+            2
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_FERRET_WHITE",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_FERRET_SABLE",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_FERRET_WHITE",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_FERRET_WHITE_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_FERRET_WHITE"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_FERRET_SABLE",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_FERRET_SABLE_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_FERRET_SABLE"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_SHARK",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_SHARK"
+      },
+      {
+        "u_add_trait": "FURRY_SHARK_SENSES"
+      },
+      {
+        "u_add_trait": "THICKSKIN"
+      },
+      {
+        "u_add_trait": "TAIL_FIN"
+      },
+      {
+        "u_add_trait": "SNOUT"
+      },
+      {
+        "u_add_trait": "FANGS"
+      },
+      {
+        "weighted_list_eocs": [
+          [
+            "EOC_FURRY_NPC_NOTHING",
+            2
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_SHARK_TIGER",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_SHARK_DARK",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_SHARK_TIGER",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_SHARK_TIGER_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_SHARK_TIGER"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_SHARK_DARK",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_SHARK_DARK_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_SHARK_DARK"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_DRAGON",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_DRAGON"
+      },
+      {
+        "u_add_trait": "FURRY_DRAGON_SENSES"
+      },
+      {
+        "u_add_trait": "SCALES"
+      },
+      {
+        "u_add_trait": "TAIL_THICK"
+      },
+      {
+        "u_add_trait": "SNOUT"
+      },
+      {
+        "u_add_trait": "FANGS"
+      },
+      {
+        "u_add_trait": "CLAWS"
+      },
+      {
+        "u_add_trait": "NIGHTVISION"
+      },
+      {
+        "weighted_list_eocs": [
+          [
+            "EOC_FURRY_NPC_NOTHING",
+            2
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_DRAGON_BLACK",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_DRAGON_GOLD",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_DRAGON_ICE",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_DRAGON_BLACK",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_DRAGON_BLACK_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_DRAGON_BLACK"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_DRAGON_GOLD",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_DRAGON_GOLD_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_DRAGON_GOLD"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_DRAGON_ICE",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_DRAGON_ICE_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_DRAGON_ICE"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_BAT",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_BAT"
+      },
+      {
+        "u_add_trait": "FURRY_BAT_SENSES"
+      },
+      {
+        "u_add_trait": "FUR"
+      },
+      {
+        "u_add_trait": "SNOUT"
+      },
+      {
+        "u_add_trait": "FANGS"
+      },
+      {
+        "u_add_trait": "NIGHTVISION"
+      },
+      {
+        "u_add_trait": "LIGHT_BONES"
+      },
+      {
+        "u_add_trait": "TROGLO"
+      },
+      {
+        "weighted_list_eocs": [
+          [
+            "EOC_FURRY_NPC_NOTHING",
+            2
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_BAT_WHITE",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_BAT_BLACK",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_BAT_WHITE",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_BAT_WHITE_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_BAT_WHITE"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_BAT_BLACK",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_BAT_BLACK_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_BAT_BLACK"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_HYENA",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_HYENA"
+      },
+      {
+        "u_add_trait": "FURRY_HYENA_SENSES"
+      },
+      {
+        "u_add_trait": "FUR"
+      },
+      {
+        "u_add_trait": "TAIL_FLUFFY"
+      },
+      {
+        "u_add_trait": "SNOUT"
+      },
+      {
+        "u_add_trait": "FANGS"
+      },
+      {
+        "u_add_trait": "NIGHTVISION"
+      },
+      {
+        "u_add_trait": "STRONGSTOMACH"
+      },
+      {
+        "u_add_trait": "GROWL"
+      },
+      {
+        "u_add_trait": "SMELLY"
+      },
+      {
+        "weighted_list_eocs": [
+          [
+            "EOC_FURRY_NPC_NOTHING",
+            2
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_HYENA_STRIPED",
+            1
+          ],
+          [
+            "EOC_FURRY_NPC_COAT_HYENA_DARK",
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_HYENA_STRIPED",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_HYENA_STRIPED_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_HYENA_STRIPED"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COAT_HYENA_DARK",
+    "effect": [
+      {
+        "u_add_trait": "FURRY_COAT_HYENA_DARK_TOP"
+      },
+      {
+        "u_add_trait": "FURRY_COAT_HYENA_DARK"
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_JOB_WANDERER",
+    "effect": [
+      {
+        "math": [
+          "u_skill('survival') += 2"
+        ]
+      },
+      {
+        "math": [
+          "u_skill('dodge') += 2"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_JOB_HUNTER",
+    "effect": [
+      {
+        "math": [
+          "u_skill('survival') += 3"
+        ]
+      },
+      {
+        "math": [
+          "u_skill('archery') += 3"
+        ]
+      },
+      {
+        "math": [
+          "u_skill('gun') += 2"
+        ]
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_JOB_TRADER",
+    "effect": [
+      {
+        "math": [
+          "u_skill('speech') += 4"
+        ]
+      },
+      {
+        "u_spawn_item": "FURRY_TRADER_goods",
+        "suppress_message": true,
+        "use_item_group": true
+      },
+      {
+        "u_spawn_item": "FURRY_TRADER_goods",
+        "suppress_message": true,
+        "use_item_group": true
+      },
+      {
+        "u_spawn_item": "FURRY_TRADER_goods",
+        "suppress_message": true,
+        "use_item_group": true
+      },
+      {
+        "u_spawn_item": "FURRY_TRADER_goods",
+        "suppress_message": true,
+        "use_item_group": true
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_JOB_MEDIC",
+    "effect": [
+      {
+        "math": [
+          "u_skill('firstaid') += 4"
+        ]
+      },
+      {
+        "u_spawn_item": "bandages",
+        "suppress_message": true,
+        "count": 3
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_COLLAR",
+    "effect": [
+      {
+        "u_spawn_item": "furry_collar",
+        "suppress_message": true,
+        "force_equip": true
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_BANDANA",
+    "effect": [
+      {
+        "u_spawn_item": "furry_bandana",
+        "suppress_message": true,
+        "force_equip": true
+      }
+    ]
+  },
+  {
+    "type": "effect_on_condition",
+    "id": "EOC_FURRY_NPC_NOTHING",
+    "effect": []
+  }
+]

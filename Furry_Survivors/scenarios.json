@@ -1,0 +1,529 @@
+[
+  {
+    "type": "scenario",
+    "id": "furry_wolf",
+    "name": "Фурри: волк",
+    "points": 0,
+    "description": "Мир рухнул, а у тебя есть клыки, густая шкура и лучший нюх в округе. Плюсы: сила, выносливость, броня из меха, укус, слух, ночное зрение. Минусы: нужно больше еды, сильный запах, рычащий голос, летом жарко.",
+    "start_name": "На выбор",
+    "allowed_locs": [
+      "sloc_shelter_safe",
+      "sloc_house",
+      "sloc_house_boarded",
+      "sloc_animalshelter",
+      "sloc_petstore",
+      "sloc_forest",
+      "sloc_field",
+      "sloc_campsite"
+    ],
+    "forced_traits": [
+      "FURRY_WOLF",
+      "FURRY_WOLF_SENSES",
+      "LUPINE_FUR",
+      "LUPINE_EARS",
+      "TAIL_FLUFFY",
+      "SNOUT",
+      "FANGS",
+      "NIGHTVISION",
+      "SMELLY",
+      "GROWL"
+    ],
+    "flags": [
+      "LONE_START"
+    ],
+    "traits": [
+      "FURRY_COAT_WOLF_BLACK",
+      "FURRY_COAT_WOLF_WHITE",
+      "FURRY_COAT_WOLF_BROWN"
+    ],
+    "professions": [
+      "furry_prof_wolf_hunter"
+    ],
+    "add_professions": true
+  },
+  {
+    "type": "scenario",
+    "id": "furry_fox",
+    "name": "Фурри: лис",
+    "points": 0,
+    "description": "Мир рухнул, но лисы всегда выкручиваются. Плюсы: ловкость, восприятие, тихий шаг, слух, ночное зрение, клыки, обаяние. Минусы: меньше здоровья и переносимого веса, сильный запах, шубка защищает слабее волчьей.",
+    "start_name": "На выбор",
+    "allowed_locs": [
+      "sloc_shelter_safe",
+      "sloc_house",
+      "sloc_house_boarded",
+      "sloc_animalshelter",
+      "sloc_petstore",
+      "sloc_forest",
+      "sloc_field",
+      "sloc_campsite"
+    ],
+    "forced_traits": [
+      "FURRY_FOX",
+      "FURRY_FOX_SENSES",
+      "FELINE_FUR",
+      "LUPINE_EARS",
+      "TAIL_FLUFFY",
+      "SNOUT",
+      "FANGS",
+      "NIGHTVISION",
+      "LIGHTSTEP",
+      "SMELLY"
+    ],
+    "flags": [
+      "LONE_START"
+    ],
+    "traits": [
+      "FURRY_COAT_FOX_ARCTIC",
+      "FURRY_COAT_FOX_SILVER",
+      "FURRY_COAT_FOX_SAND"
+    ],
+    "professions": [
+      "furry_prof_fox_thief"
+    ],
+    "add_professions": true
+  },
+  {
+    "type": "scenario",
+    "id": "furry_cat",
+    "name": "Фурри: кот",
+    "points": 0,
+    "description": "Мир рухнул, а кто теперь будет наполнять миску? Плюсы: ловкость, втяжные когти, кошачье зрение в темноте, тихий шаг, обаяние. Минусы: быстро выдыхаешься, часто хочешь спать, ненавидишь воду, нюх слабее, чем у волка и лисы.",
+    "start_name": "На выбор",
+    "allowed_locs": [
+      "sloc_shelter_safe",
+      "sloc_house",
+      "sloc_house_boarded",
+      "sloc_animalshelter",
+      "sloc_petstore",
+      "sloc_forest",
+      "sloc_field",
+      "sloc_campsite"
+    ],
+    "forced_traits": [
+      "FURRY_CAT",
+      "FURRY_CAT_SENSES",
+      "FELINE_FUR",
+      "FELINE_EARS",
+      "TAIL_LONG",
+      "SNOUT",
+      "FEL_EYE",
+      "FEL_NV",
+      "CLAWS_RETRACT",
+      "LIGHTSTEP",
+      "SLEEPY",
+      "HATES_WATER"
+    ],
+    "flags": [
+      "LONE_START"
+    ],
+    "traits": [
+      "FURRY_COAT_CAT_ORANGE",
+      "FURRY_COAT_CAT_BLACK",
+      "FURRY_COAT_CAT_SIAMESE"
+    ],
+    "professions": [
+      "furry_prof_cat_ninja"
+    ],
+    "add_professions": true
+  },
+  {
+    "type": "scenario",
+    "id": "furry_rabbit",
+    "name": "Фурри: кролик",
+    "points": 0,
+    "description": "Мир рухнул, и бегать теперь надо быстрее всех. Плюсы: быстрые ноги, выносливость, отличный слух, тихий шаг, тёплая шубка, обаяние. Минусы: слабее и хрупче других, плохо переносишь мясо.",
+    "start_name": "На выбор",
+    "allowed_locs": [
+      "sloc_shelter_safe",
+      "sloc_house",
+      "sloc_house_boarded",
+      "sloc_animalshelter",
+      "sloc_petstore",
+      "sloc_forest",
+      "sloc_field",
+      "sloc_campsite"
+    ],
+    "forced_traits": [
+      "FURRY_RABBIT",
+      "FURRY_RABBIT_SENSES",
+      "RABBIT_FUR",
+      "RABBIT_EARS",
+      "TAIL_RABBIT",
+      "RABBIT_NOSE",
+      "FLEET",
+      "LIGHTSTEP",
+      "VEGETARIAN"
+    ],
+    "flags": [
+      "LONE_START"
+    ],
+    "traits": [
+      "FURRY_COAT_RABBIT_BROWN",
+      "FURRY_COAT_RABBIT_GREY",
+      "FURRY_COAT_RABBIT_BLACK"
+    ],
+    "professions": [
+      "furry_prof_rabbit_courier"
+    ],
+    "add_professions": true
+  },
+  {
+    "type": "scenario",
+    "id": "furry_bear",
+    "name": "Фурри: медведь",
+    "points": 0,
+    "description": "Мир рухнул прямо посреди спячки, и кто-то за это ответит. Плюсы: огромная сила, здоровье, самая толстая шкура, когти, клыки, лучший нюх. Минусы: медленный и неуклюжий, ешь за двоих, сильный запах, когти мешают мелкой работе, летом очень жарко.",
+    "start_name": "На выбор",
+    "allowed_locs": [
+      "sloc_shelter_safe",
+      "sloc_house",
+      "sloc_house_boarded",
+      "sloc_animalshelter",
+      "sloc_petstore",
+      "sloc_forest",
+      "sloc_field",
+      "sloc_campsite"
+    ],
+    "forced_traits": [
+      "FURRY_BEAR",
+      "FURRY_BEAR_SENSES",
+      "URSINE_FUR",
+      "URSINE_EARS",
+      "SNOUT",
+      "FANGS",
+      "CLAWS",
+      "SMELLY"
+    ],
+    "flags": [
+      "LONE_START"
+    ],
+    "traits": [
+      "FURRY_COAT_BEAR_PANDA",
+      "FURRY_COAT_BEAR_POLAR",
+      "FURRY_COAT_BEAR_BLACK"
+    ],
+    "professions": [
+      "furry_prof_bear_ranger"
+    ],
+    "add_professions": true
+  },
+  {
+    "type": "scenario",
+    "id": "furry_raccoon",
+    "name": "Фурри: енот",
+    "points": 0,
+    "description": "Мир рухнул, и все мусорки теперь твои. Плюсы: ловкость, интеллект, ночное зрение, крепкий желудок, слух, обаяние. Минусы: слабее, ешь больше, сильный запах, часто хочешь спать, зверь-то ночной.",
+    "start_name": "На выбор",
+    "allowed_locs": [
+      "sloc_shelter_safe",
+      "sloc_house",
+      "sloc_house_boarded",
+      "sloc_animalshelter",
+      "sloc_petstore",
+      "sloc_forest",
+      "sloc_field",
+      "sloc_campsite"
+    ],
+    "forced_traits": [
+      "FURRY_RACCOON",
+      "FURRY_RACCOON_SENSES",
+      "FUR",
+      "URSINE_EARS",
+      "TAIL_FLUFFY",
+      "SNOUT",
+      "NIGHTVISION",
+      "STRONGSTOMACH",
+      "SLEEPY",
+      "SMELLY"
+    ],
+    "flags": [
+      "LONE_START"
+    ],
+    "traits": [
+      "FURRY_COAT_RACCOON_RED",
+      "FURRY_COAT_RACCOON_WHITE"
+    ],
+    "professions": [
+      "furry_prof_raccoon_scavenger"
+    ],
+    "add_professions": true
+  },
+  {
+    "type": "scenario",
+    "id": "furry_lizard",
+    "name": "Фурри: ящер",
+    "points": 0,
+    "description": "Мир рухнул, динозавры это уже проходили. Плюсы: чешуя как броня, быстро заживают раны, клыки, хвост, меньше нужно еды. Минусы: на холоде становишься медленным, людей убеждать труднее.",
+    "start_name": "На выбор",
+    "allowed_locs": [
+      "sloc_shelter_safe",
+      "sloc_house",
+      "sloc_house_boarded",
+      "sloc_animalshelter",
+      "sloc_petstore",
+      "sloc_forest",
+      "sloc_field",
+      "sloc_campsite"
+    ],
+    "forced_traits": [
+      "FURRY_LIZARD",
+      "FURRY_LIZARD_SENSES",
+      "SCALES",
+      "TAIL_THICK",
+      "SNOUT",
+      "FANGS",
+      "LIZ_EYE",
+      "COLDBLOOD",
+      "FASTHEALER"
+    ],
+    "flags": [
+      "LONE_START"
+    ],
+    "traits": [
+      "FURRY_COAT_LIZARD_BLUE",
+      "FURRY_COAT_LIZARD_RED",
+      "FURRY_COAT_LIZARD_SAND"
+    ],
+    "professions": [
+      "furry_prof_lizard_tracker"
+    ],
+    "add_professions": true
+  },
+  {
+    "type": "scenario",
+    "id": "furry_deer",
+    "name": "Фурри: олень",
+    "points": 0,
+    "description": "Мир рухнул, и в лесу теперь не самые вежливые соседи. Плюсы: зоркость, отличный слух, быстрые ноги, выносливость, тихий шаг, тёплая шерсть, обаяние. Минусы: меньше здоровья, плохо переносишь мясо.",
+    "start_name": "На выбор",
+    "allowed_locs": [
+      "sloc_shelter_safe",
+      "sloc_house",
+      "sloc_house_boarded",
+      "sloc_animalshelter",
+      "sloc_petstore",
+      "sloc_forest",
+      "sloc_field",
+      "sloc_campsite"
+    ],
+    "forced_traits": [
+      "FURRY_DEER",
+      "FURRY_DEER_SENSES",
+      "FUR",
+      "SNOUT",
+      "FLEET",
+      "LIGHTSTEP",
+      "VEGETARIAN"
+    ],
+    "flags": [
+      "LONE_START"
+    ],
+    "traits": [
+      "FURRY_COAT_DEER_WHITE",
+      "FURRY_COAT_DEER_DARK"
+    ],
+    "professions": [
+      "furry_prof_deer_herbalist"
+    ],
+    "add_professions": true
+  },
+  {
+    "type": "scenario",
+    "id": "furry_ferret",
+    "name": "Фурри: хорёк",
+    "points": 0,
+    "description": "Мир рухнул, зато теперь можно залезть куда угодно. Плюсы: большая ловкость, быстрые движения, ночное зрение, тихий шаг, клыки, тёплая шерсть. Минусы: хрупкость, маленькая грузоподъёмность, ешь больше, сильный запах, часто хочешь спать.",
+    "start_name": "На выбор",
+    "allowed_locs": [
+      "sloc_shelter_safe",
+      "sloc_house",
+      "sloc_house_boarded",
+      "sloc_animalshelter",
+      "sloc_petstore",
+      "sloc_forest",
+      "sloc_field",
+      "sloc_campsite"
+    ],
+    "forced_traits": [
+      "FURRY_FERRET",
+      "FURRY_FERRET_SENSES",
+      "FUR",
+      "TAIL_FLUFFY",
+      "SNOUT",
+      "FANGS",
+      "NIGHTVISION",
+      "LIGHTSTEP",
+      "SLEEPY",
+      "SMELLY"
+    ],
+    "flags": [
+      "LONE_START"
+    ],
+    "traits": [
+      "FURRY_COAT_FERRET_WHITE",
+      "FURRY_COAT_FERRET_SABLE"
+    ],
+    "professions": [
+      "furry_prof_ferret_smuggler"
+    ],
+    "add_professions": true
+  },
+  {
+    "type": "scenario",
+    "id": "furry_shark",
+    "name": "Фурри: акула",
+    "points": 0,
+    "description": "Мир рухнул, но в воде всё ещё спокойно, потому что там ты. Плюсы: сила, здоровье, клыки, крепкая кожа, дышишь под водой, быстро плаваешь. Минусы: на суше чуть медленнее, ешь больше, людей убеждать труднее.",
+    "start_name": "На выбор",
+    "allowed_locs": [
+      "sloc_shelter_safe",
+      "sloc_house",
+      "sloc_house_boarded",
+      "sloc_animalshelter",
+      "sloc_petstore",
+      "sloc_forest",
+      "sloc_field",
+      "sloc_campsite"
+    ],
+    "forced_traits": [
+      "FURRY_SHARK",
+      "FURRY_SHARK_SENSES",
+      "THICKSKIN",
+      "TAIL_FIN",
+      "SNOUT",
+      "FANGS"
+    ],
+    "flags": [
+      "LONE_START"
+    ],
+    "traits": [
+      "FURRY_COAT_SHARK_TIGER",
+      "FURRY_COAT_SHARK_DARK"
+    ],
+    "professions": [
+      "furry_prof_shark_rescuer"
+    ],
+    "add_professions": true
+  },
+  {
+    "type": "scenario",
+    "id": "furry_dragon",
+    "name": "Фурри: дракон",
+    "points": 0,
+    "description": "Мир рухнул, и сокровища остались без присмотра. Плюсы: сила, зоркость, чешуя как броня, стойкость к огню, клыки, когти, ночное зрение. Минусы: ешь в полтора раза больше, ловкость ниже, когти мешают мелкой работе.",
+    "start_name": "На выбор",
+    "allowed_locs": [
+      "sloc_shelter_safe",
+      "sloc_house",
+      "sloc_house_boarded",
+      "sloc_animalshelter",
+      "sloc_petstore",
+      "sloc_forest",
+      "sloc_field",
+      "sloc_campsite"
+    ],
+    "forced_traits": [
+      "FURRY_DRAGON",
+      "FURRY_DRAGON_SENSES",
+      "SCALES",
+      "TAIL_THICK",
+      "SNOUT",
+      "FANGS",
+      "CLAWS",
+      "NIGHTVISION"
+    ],
+    "flags": [
+      "LONE_START"
+    ],
+    "traits": [
+      "FURRY_COAT_DRAGON_BLACK",
+      "FURRY_COAT_DRAGON_GOLD",
+      "FURRY_COAT_DRAGON_ICE"
+    ],
+    "professions": [
+      "furry_prof_dragon_smith"
+    ],
+    "add_professions": true
+  },
+  {
+    "type": "scenario",
+    "id": "furry_bat",
+    "name": "Фурри: летучая мышь",
+    "points": 0,
+    "description": "Мир рухнул, и ночь теперь твоя целиком. Плюсы: эхолокация, острейший слух, ловкость, ночное зрение, лёгкие кости и быстрые движения, клыки. Минусы: мало сил и здоровья, удары тупым больнее, на ярком солнце становится хуже.",
+    "start_name": "На выбор",
+    "allowed_locs": [
+      "sloc_shelter_safe",
+      "sloc_house",
+      "sloc_house_boarded",
+      "sloc_animalshelter",
+      "sloc_petstore",
+      "sloc_forest",
+      "sloc_field",
+      "sloc_campsite"
+    ],
+    "forced_traits": [
+      "FURRY_BAT",
+      "FURRY_BAT_SENSES",
+      "FUR",
+      "SNOUT",
+      "FANGS",
+      "NIGHTVISION",
+      "LIGHT_BONES",
+      "TROGLO"
+    ],
+    "flags": [
+      "LONE_START"
+    ],
+    "traits": [
+      "FURRY_COAT_BAT_WHITE",
+      "FURRY_COAT_BAT_BLACK"
+    ],
+    "professions": [
+      "furry_prof_bat_watchman"
+    ],
+    "add_professions": true
+  },
+  {
+    "type": "scenario",
+    "id": "furry_hyena",
+    "name": "Фурри: гиена",
+    "points": 0,
+    "description": "Мир рухнул, и это почему-то очень смешно. Плюсы: сила, выносливость, терпишь боль, клыки, крепкий желудок, ночное зрение, шерсть. Минусы: ешь больше, сильный запах, рычащий голос, людей убеждать труднее.",
+    "start_name": "На выбор",
+    "allowed_locs": [
+      "sloc_shelter_safe",
+      "sloc_house",
+      "sloc_house_boarded",
+      "sloc_animalshelter",
+      "sloc_petstore",
+      "sloc_forest",
+      "sloc_field",
+      "sloc_campsite"
+    ],
+    "forced_traits": [
+      "FURRY_HYENA",
+      "FURRY_HYENA_SENSES",
+      "FUR",
+      "TAIL_FLUFFY",
+      "SNOUT",
+      "FANGS",
+      "NIGHTVISION",
+      "STRONGSTOMACH",
+      "GROWL",
+      "SMELLY"
+    ],
+    "flags": [
+      "LONE_START"
+    ],
+    "traits": [
+      "FURRY_COAT_HYENA_STRIPED",
+      "FURRY_COAT_HYENA_DARK"
+    ],
+    "professions": [
+      "furry_prof_hyena_raider"
+    ],
+    "add_professions": true
+  }
+]

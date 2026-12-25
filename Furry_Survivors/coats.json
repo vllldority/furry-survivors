@@ -1,0 +1,1286 @@
+[
+  {
+    "type": "mutation_category",
+    "id": "FURRY",
+    "name": "Фурри",
+    "threshold_mut": "THRESH_FURRY",
+    "mutagen_message": "Шёрстка на загривке встаёт дыбом.",
+    "memorial_message": "Остался собой: пушистым.",
+    "wip": true,
+    "skip_test": true
+  },
+  {
+    "type": "mutation",
+    "id": "THRESH_FURRY",
+    "name": "Фурри",
+    "description": "Ты фурри до кончика хвоста.",
+    "threshold": true,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation_type",
+    "id": "FURRY_COAT"
+  },
+  {
+    "type": "mutation_type",
+    "id": "FURRY_COAT_TOP"
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_WOLF_BLACK_TOP",
+    "name": "Окрас: чёрный (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_WOLF_BLACK",
+    "name": "Окрас: чёрный",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_WOLF_BLACK_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_WOLF_WHITE_TOP",
+    "name": "Окрас: белый (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_WOLF_WHITE",
+    "name": "Окрас: белый",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_WOLF_WHITE_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_WOLF_BROWN_TOP",
+    "name": "Окрас: бурый (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_WOLF_BROWN",
+    "name": "Окрас: бурый",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_WOLF_BROWN_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_FOX_ARCTIC_TOP",
+    "name": "Окрас: полярная (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_FOX_ARCTIC",
+    "name": "Окрас: полярная",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_FOX_ARCTIC_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_FOX_SILVER_TOP",
+    "name": "Окрас: чернобурая (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_FOX_SILVER",
+    "name": "Окрас: чернобурая",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_FOX_SILVER_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_FOX_SAND_TOP",
+    "name": "Окрас: песчаная (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_FOX_SAND",
+    "name": "Окрас: песчаная",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_FOX_SAND_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_CAT_ORANGE_TOP",
+    "name": "Окрас: рыжий (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_CAT_ORANGE",
+    "name": "Окрас: рыжий",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_CAT_ORANGE_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_CAT_BLACK_TOP",
+    "name": "Окрас: чёрный (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_CAT_BLACK",
+    "name": "Окрас: чёрный",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_CAT_BLACK_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_CAT_SIAMESE_TOP",
+    "name": "Окрас: сиамский (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_CAT_SIAMESE",
+    "name": "Окрас: сиамский",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_CAT_SIAMESE_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_RABBIT_BROWN_TOP",
+    "name": "Окрас: бурый (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_RABBIT_BROWN",
+    "name": "Окрас: бурый",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_RABBIT_BROWN_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_RABBIT_GREY_TOP",
+    "name": "Окрас: серый (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_RABBIT_GREY",
+    "name": "Окрас: серый",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_RABBIT_GREY_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_RABBIT_BLACK_TOP",
+    "name": "Окрас: чёрный (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_RABBIT_BLACK",
+    "name": "Окрас: чёрный",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_RABBIT_BLACK_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_BEAR_PANDA_TOP",
+    "name": "Окрас: панда (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_BEAR_PANDA",
+    "name": "Окрас: панда",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_BEAR_PANDA_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_BEAR_POLAR_TOP",
+    "name": "Окрас: белый (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_BEAR_POLAR",
+    "name": "Окрас: белый",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_BEAR_POLAR_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_BEAR_BLACK_TOP",
+    "name": "Окрас: чёрный (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_BEAR_BLACK",
+    "name": "Окрас: чёрный",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_BEAR_BLACK_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_RACCOON_RED_TOP",
+    "name": "Окрас: рыжий (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_RACCOON_RED",
+    "name": "Окрас: рыжий",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_RACCOON_RED_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_RACCOON_WHITE_TOP",
+    "name": "Окрас: белый (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_RACCOON_WHITE",
+    "name": "Окрас: белый",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_RACCOON_WHITE_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_LIZARD_BLUE_TOP",
+    "name": "Окрас: синий (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_LIZARD_BLUE",
+    "name": "Окрас: синий",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_LIZARD_BLUE_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_LIZARD_RED_TOP",
+    "name": "Окрас: красный (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_LIZARD_RED",
+    "name": "Окрас: красный",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_LIZARD_RED_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_LIZARD_SAND_TOP",
+    "name": "Окрас: песчаный (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_LIZARD_SAND",
+    "name": "Окрас: песчаный",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_LIZARD_SAND_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_DEER_WHITE_TOP",
+    "name": "Окрас: белый (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_DEER_WHITE",
+    "name": "Окрас: белый",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_DEER_WHITE_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_DEER_DARK_TOP",
+    "name": "Окрас: тёмный (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_DEER_DARK",
+    "name": "Окрас: тёмный",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_DEER_DARK_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_FERRET_WHITE_TOP",
+    "name": "Окрас: белый (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_FERRET_WHITE",
+    "name": "Окрас: белый",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_FERRET_WHITE_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_FERRET_SABLE_TOP",
+    "name": "Окрас: тёмный (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_FERRET_SABLE",
+    "name": "Окрас: тёмный",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_FERRET_SABLE_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_SHARK_TIGER_TOP",
+    "name": "Окрас: тигровая (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_SHARK_TIGER",
+    "name": "Окрас: тигровая",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_SHARK_TIGER_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_SHARK_DARK_TOP",
+    "name": "Окрас: тёмная (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_SHARK_DARK",
+    "name": "Окрас: тёмная",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_SHARK_DARK_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_DRAGON_BLACK_TOP",
+    "name": "Окрас: чёрный (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_DRAGON_BLACK",
+    "name": "Окрас: чёрный",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_DRAGON_BLACK_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_DRAGON_GOLD_TOP",
+    "name": "Окрас: золотой (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_DRAGON_GOLD",
+    "name": "Окрас: золотой",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_DRAGON_GOLD_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_DRAGON_ICE_TOP",
+    "name": "Окрас: ледяной (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_DRAGON_ICE",
+    "name": "Окрас: ледяной",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_DRAGON_ICE_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_BAT_WHITE_TOP",
+    "name": "Окрас: белый (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_BAT_WHITE",
+    "name": "Окрас: белый",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_BAT_WHITE_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_BAT_BLACK_TOP",
+    "name": "Окрас: чёрный (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_BAT_BLACK",
+    "name": "Окрас: чёрный",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_BAT_BLACK_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_HYENA_STRIPED_TOP",
+    "name": "Окрас: полосатая (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_HYENA_STRIPED",
+    "name": "Окрас: полосатая",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_HYENA_STRIPED_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_HYENA_DARK_TOP",
+    "name": "Окрас: тёмная (уши и хвост)",
+    "description": "Часть окраса, добавляется сама.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT_TOP"
+    ],
+    "player_display": false,
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  },
+  {
+    "type": "mutation",
+    "id": "FURRY_COAT_HYENA_DARK",
+    "name": "Окрас: тёмная",
+    "description": "Цвет твоей шерсти, чешуи или кожи. Только внешность, на силы не влияет.",
+    "category": [
+      "FURRY"
+    ],
+    "types": [
+      "FURRY_COAT"
+    ],
+    "prereqs": [
+      "FURRY_COAT_HYENA_DARK_TOP"
+    ],
+    "points": 0,
+    "valid": false,
+    "purifiable": false,
+    "chargen_allow_npc": false,
+    "random_start_allowed": false
+  }
+]
